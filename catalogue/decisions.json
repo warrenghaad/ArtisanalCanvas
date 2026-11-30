@@ -91,5 +91,23 @@
     "state": "proposed",
     "decidedBy": "claude",
     "source": "catalogue/RECONCILIATION.md C6, C7"
+  },
+  {
+    "id": "eventual-sale",
+    "date": "2026-11-28",
+    "statement": "ArtisanalCanvas should eventually run independently and be sold to individual adult learners, schools or districts, and individual teachers; selling is not a current concern.",
+    "rationale": "Owner: \"Ultimately i want the app to run independently... this is something that i would want to sell\" and \"all of the above. the sellable aspect of isn’t a concern right now. but eventually it will be.\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-28"
+  },
+  {
+    "id": "dont-block-sellability",
+    "date": "2026-11-28",
+    "statement": "Current build choices must not make the later sellable version harder: do not deepen the shared demo account, keep each user’s data separable, and prefer services that can later provide accounts and storage.",
+    "rationale": "Follows from eventual-sale without making selling a current task.",
+    "state": "proposed",
+    "decidedBy": "claude",
+    "source": "catalogue-kit/CONSIDERATIONS.md §2.5"
   }
 ]

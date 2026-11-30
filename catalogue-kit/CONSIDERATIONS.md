@@ -109,7 +109,18 @@ Attractive screens can imply features that don't exist. **[Default]** Look for a
 - **[Default] Other versions of the project are evidence only about themselves.** Code on another branch is *incoming*, not *in the app*.
 - **[Default] Figma coverage means every page,** down to relevant frames, components, variants, and interactions, with a row per page in the source ledger.
 
-### 2.5 When sources disagree
+### 2.5 Future sellability (limitation notes, not status)
+
+**[Default]** When researching a function, note in `status.note` whether it depends on anything that would block running the app independently or selling it later:
+
+- a single shared account instead of each person's own account;
+- files saved to the server's own disk instead of permanent storage;
+- AI calls with no limit or cost tracking per person;
+- data that mixes users together.
+
+These are limitations, not statuses. A function can be *Working* and still carry one. **[Owner decides]** when sellability becomes a current concern; until then these notes only make the later work visible.
+
+### 2.6 When sources disagree
 
 **[Default]** Keep both, label their kinds, and raise an open question. Never quietly pick one.
 
