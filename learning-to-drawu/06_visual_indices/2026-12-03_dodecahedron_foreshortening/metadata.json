@@ -1,0 +1,62 @@
+{
+  "vertices": 20,
+  "edges": 30,
+  "faces": 12,
+  "vertices_per_face": 5,
+  "faces_per_vertex": 3,
+  "edge_length": 1.2360679774997894,
+  "edge_length_spread": 2.220446049250313e-16,
+  "maximum_face_coplanarity_error": 1.5927781587719384e-10,
+  "front_face_circumradius": 1.0514622242026517,
+  "outline_radius": 1.7013016166464527,
+  "outline_to_front_radius_ratio": 1.618033988749895,
+  "face_on_visible_faces": 6,
+  "projection": "orthographic / parallel",
+  "face_labels": {
+    "6": "A",
+    "16": "B",
+    "4": "C",
+    "8": "D",
+    "14": "E"
+  },
+  "source_coordinates": "(\u00b11,\u00b11,\u00b11), (0,\u00b11/\u03c6,\u00b1\u03c6), (\u00b11/\u03c6,\u00b1\u03c6,0), (\u00b1\u03c6,0,\u00b11/\u03c6)",
+  "warning": "A head is not anatomically a regular dodecahedron. These studies isolate connected planes and foreshortening.",
+  "gif_frames": 130,
+  "files": {
+    "05-conceptual-map.png": {
+      "bytes": 178722,
+      "pixels": [
+        2017,
+        1173
+      ]
+    },
+    "02-turn-and-tip.png": {
+      "bytes": 409084,
+      "pixels": [
+        2760,
+        2599
+      ]
+    },
+    "01-construction.png": {
+      "bytes": 442645,
+      "pixels": [
+        2760,
+        2599
+      ]
+    },
+    "04-rotation.gif": {
+      "bytes": 3207190,
+      "pixels": [
+        800,
+        800
+      ]
+    },
+    "03-one-face.png": {
+      "bytes": 254325,
+      "pixels": [
+        3450,
+        1472
+      ]
+    }
+  }
+}
