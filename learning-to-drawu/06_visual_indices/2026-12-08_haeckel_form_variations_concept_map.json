@@ -1,0 +1,126 @@
+{
+  "lesson_id": "2026-12-08-haeckel-form-variations",
+  "date_local": "2026-12-08",
+  "timezone": "America/Phoenix",
+  "project": "Learning to Drawu / Line All Richie",
+  "status": "proposed_practice_not_assessed",
+  "user_correction_verbatim": "I’m look more so for its application or practice in different forms. Haeckel like",
+  "relation_to_previous": {
+    "relation": "refines_requested_scope",
+    "prior_lesson": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/learning-to-drawu/05_drills/2026-12-08_shell_curves.md",
+    "prior_notion": "https://app.notion.com/p/431410ee31e9813d9c70e7540d7986f7",
+    "preservation": "Prior lesson retained as first response; correction and new application lesson linked without rewriting source."
+  },
+  "primary_target": "transfer_curvature_and_negative_space_across_form_families",
+  "parallel_progressions": [
+    [
+      "shared operation",
+      "controlled variable",
+      "different forms"
+    ],
+    [
+      "local module",
+      "carrier",
+      "composition"
+    ],
+    [
+      "surface",
+      "openings",
+      "depth readability"
+    ]
+  ],
+  "existing_uml": {
+    "schema_url": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "relationship_instances": [
+      {
+        "from_role": "lesson",
+        "relation": "stages",
+        "to_role": "construction_recipe"
+      },
+      {
+        "from_role": "visual_asset",
+        "relation": "renders",
+        "to_role": "construction_recipe"
+      }
+    ],
+    "scope": "New proposed lesson instances, no existing model or canon modified."
+  },
+  "source_distinctions": {
+    "user_intent": "Practice/application in different forms, Haeckel-like.",
+    "assistant_design": "The four families and operation mapping are proposed practice choices.",
+    "illustration_status": "Generated stylistic studies and construction aids; not exact taxonomic diagrams."
+  },
+  "assessment": "No learner drawing assessed; no completion or mastery inferred.",
+  "operation_families": [
+    {
+      "id": "ribbed_enclosure",
+      "forms": [
+        "fan",
+        "cup",
+        "bell"
+      ],
+      "practice_operation": "carry ribs across related enclosures",
+      "variable": "depth",
+      "readability_constraint": "ribs follow each local surface"
+    },
+    {
+      "id": "rolled_edge",
+      "forms": [
+        "petal",
+        "trumpet",
+        "floating mantle"
+      ],
+      "practice_operation": "roll an edge with a return line",
+      "variable": "edge roll",
+      "readability_constraint": "inside and outside stay distinguishable"
+    },
+    {
+      "id": "curved_modules",
+      "forms": [
+        "arm",
+        "rosette",
+        "crown"
+      ],
+      "practice_operation": "repeat one hooked cup module on different carriers",
+      "variable": "carrier",
+      "readability_constraint": "module orientation follows carrier direction"
+    },
+    {
+      "id": "porous_surfaces",
+      "forms": [
+        "mesh strip",
+        "porous cone",
+        "hollow globe"
+      ],
+      "practice_operation": "bend a field of holes across carriers",
+      "variable": "surface curvature",
+      "readability_constraint": "openings belong to the turning surface"
+    }
+  ],
+  "four_dimensional_mapping": {
+    "X_Granularity": [
+      "curve",
+      "edge/rib/unit/hole",
+      "supporting body",
+      "composite form"
+    ],
+    "Y_Relations": [
+      "spreads_over",
+      "rolls_at_edge",
+      "repeats_along",
+      "rotates_around",
+      "bounds_opening",
+      "occludes",
+      "transfers_to"
+    ],
+    "Z_Specificity": [
+      "general curved-form operation",
+      "Haeckel-inspired application",
+      "personal invented organism"
+    ],
+    "W_Build_Operation": {
+      "build": "reusable exercise and visual assets",
+      "operation": "pen practice, comparison, critique"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+digraph HaeckelApplications {
+ graph [rankdir=TB, bgcolor="#f8f5ed", pad=0.4, nodesep=0.35, ranksep=0.65, dpi=165, fontname="DejaVu Sans", label="CURVE OPERATIONS ACROSS FORMS\nHaeckel-inspired practice • proposed lesson", labelloc=t, fontsize=23];
+ node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#596c72", penwidth=1.4, fontname="DejaVu Sans", fontsize=15, margin="0.18,0.14"];
+ edge [color="#596c72", arrowsize=0.8, fontname="DejaVu Sans", fontsize=12];
+ lesson [label="Lesson\nApply shared operations across forms", fillcolor="#dae8e6"];
+ assets [label="Visual assets\nFour raster practice studies", fillcolor="#e8e2d6"];
+ recipes [label="Construction recipes\nKeep an operation • vary one condition"];
+ ribs [label="Ribs across an enclosure\nFan → cup → bell\nChange depth"];
+ rim [label="Roll an edge\nPetal → trumpet → mantle\nChange roll"];
+ module [label="Repeat a hooked cup\nArm → rosette → crown\nChange carrier"];
+ pores [label="Bend a field of holes\nStrip → cone → globe\nChange surface curvature"];
+ read [label="Shared test\nLocal surface direction and front/back order stay readable", fillcolor="#dae8e6"];
+ lesson -> recipes [label="stages"];
+ assets -> recipes [label="renders"];
+ recipes -> ribs [label="applies"];
+ recipes -> rim [label="applies"];
+ recipes -> module [label="applies"];
+ recipes -> pores [label="applies"];
+ ribs -> read [label="checks"];
+ rim -> read [label="checks"];
+ module -> read [label="checks"];
+ pores -> read [label="checks"];
+ {rank=same; lesson; assets;}
+ {rank=same; ribs; rim; module; pores;}
+}
