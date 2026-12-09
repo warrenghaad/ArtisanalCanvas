@@ -1,0 +1,22 @@
+digraph ShellLesson {
+ graph [rankdir=TB, bgcolor="#f8f5ed", pad=0.4, nodesep=0.45, ranksep=0.6, dpi=170, fontname="DejaVu Sans", label="SHELL CURVES — LESSON RELATIONSHIPS\nProposed practice • no learner assessment", labelloc=t, fontsize=22];
+ node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#596c72", penwidth=1.4, fontname="DejaVu Sans", fontsize=15, margin="0.20,0.14"];
+ edge [color="#596c72", arrowsize=0.8, fontname="DejaVu Sans", fontsize=12];
+ lesson [label="Lesson\nShell curvature and hollow space", fillcolor="#dae8e6"];
+ recipes [label="Construction recipes\nCurl → rim → coil → variation"];
+ assets [label="Visual assets\nFour raster teaching plates", fillcolor="#e8e2d6"];
+ curves [label="Cross-contours\nWrap across a curved surface"];
+ lip [label="Near lip\nOccludes a farther contour"];
+ coil [label="Growing coil\nEnlarges while turning"];
+ read [label="Readable form\nSurface turn • cavity • overlap", fillcolor="#dae8e6"];
+ lesson -> recipes [label="stages"];
+ assets -> recipes [label="renders"];
+ recipes -> curves [label="practices"];
+ recipes -> lip [label="practices"];
+ recipes -> coil [label="practices"];
+ curves -> read [label="clarifies"];
+ lip -> read [label="bounds"];
+ coil -> read [label="organizes"];
+ {rank=same; lesson; assets;}
+ {rank=same; curves; lip; coil;}
+}
