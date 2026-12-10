@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-03",
+  "timezone": "America/Phoenix",
+  "project": "Learning to Drawu / Line All Richie",
+  "status": "proposed curriculum mapping; no source or canon changes",
+  "source_model": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+  "related_notion_page": "https://app.notion.com/p/3ec410ee31e9813898aff267de5a3230",
+  "learning_coordinates": {
+    "progression": [
+      "Plane",
+      "Volume",
+      "Rotate"
+    ],
+    "skill_fields": [
+      "primitive forms",
+      "perspective",
+      "line control"
+    ],
+    "learning_modes": [
+      "visual construction",
+      "comparison",
+      "iteration"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "lesson.dodecahedron_foreshortening",
+      "type": "lesson",
+      "title": "Dodecahedron foreshortening",
+      "status": "studio lesson; proposed placement"
+    },
+    {
+      "id": "recipe.face_on_and_rotate",
+      "type": "construction_recipe",
+      "title": "Face-on scaffold and controlled rotations",
+      "ordered_operations": [
+        "Draw central regular pentagon",
+        "Place concentric outer circle at phi times pentagon circumradius",
+        "Extend center-to-vertex rays to outer circle",
+        "Add arc-midpoint dots between outer joints",
+        "Join ten-point silhouette and five connectors",
+        "Copy matched turn and tip views while preserving shared vertices"
+      ],
+      "prerequisites": [
+        "place five points",
+        "connect straight segments",
+        "recognize shared boundaries"
+      ],
+      "verification_tests": [
+        "Each visible region has five edges",
+        "Adjacent faces share one edge",
+        "Three faces meet at each actual vertex",
+        "Same marked face remains identifiable under rotation"
+      ],
+      "failure_signals": [
+        "extra outer points placed on chord instead of circular arc",
+        "independently drawn neighboring edges fail to coincide",
+        "turning replaced with uniform shrinking"
+      ],
+      "recovery_moves": [
+        "relocate outer points onto guide circle",
+        "plot the shared vertex once",
+        "compress the appropriate direction in a controlled parallel view"
+      ]
+    },
+    {
+      "id": "geometry.regular_dodecahedron",
+      "type": "primitive_concept",
+      "canonical_name": "regular dodecahedron",
+      "definition": "Convex regular polyhedron with twelve congruent regular pentagonal faces",
+      "dimensionality": 3,
+      "invariants": {
+        "faces": 12,
+        "edges": 30,
+        "vertices": 20,
+        "faces_per_vertex": 3,
+        "sides_per_face": 5
+      },
+      "status": "mathematical definition"
+    },
+    {
+      "id": "study.rigid_plane_rotation",
+      "type": "RigidPlaneRotationStudy",
+      "status": "proposed instructional connection"
+    },
+    {
+      "id": "existing.FacialPlaneScaffold",
+      "type": "FacialPlaneScaffold",
+      "status": "existing proposed term in Affect Atlas"
+    },
+    {
+      "id": "existing.FaceDepthCarrier",
+      "type": "FaceDepthCarrier",
+      "status": "existing proposed term in Affect Atlas"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "lesson.dodecahedron_foreshortening",
+      "type": "stages",
+      "to": "recipe.face_on_and_rotate",
+      "schema_source": "Primitive Engine Rosetta Stone"
+    },
+    {
+      "from": "recipe.face_on_and_rotate",
+      "type": "constructs",
+      "to": "geometry.regular_dodecahedron",
+      "qualification": "constructs a drawn representation"
+    },
+    {
+      "from": "study.rigid_plane_rotation",
+      "type": "practices_depth_relations_used_by",
+      "to": "existing.FacialPlaneScaffold",
+      "status": "proposed"
+    },
+    {
+      "from": "existing.FaceDepthCarrier",
+      "type": "supports",
+      "to": "existing.FacialPlaneScaffold",
+      "status": "existing proposed relation; not newly accepted"
+    },
+    {
+      "from": "01-construction.png",
+      "type": "renders",
+      "to": "recipe.face_on_and_rotate"
+    },
+    {
+      "from": "02-turn-and-tip.png",
+      "type": "renders",
+      "to": "recipe.face_on_and_rotate"
+    },
+    {
+      "from": "03-one-face.png",
+      "type": "renders",
+      "to": "recipe.face_on_and_rotate"
+    },
+    {
+      "from": "04-rotation.gif",
+      "type": "renders",
+      "to": "recipe.face_on_and_rotate"
+    }
+  ],
+  "visual_assets": [
+    {
+      "slug": "01-construction.png",
+      "mime_type": "image/png",
+      "sha256": "8c0eca08e4430aa15164bc5c2224423f1508a1a6e6844a68ce3eead0f644e54f",
+      "width": 2760,
+      "height": 2599,
+      "frames": 1,
+      "source_note": "New deterministic raster rendering; exact regular-dodecahedron mesh for geometry plates; existing-model relationships for conceptual map."
+    },
+    {
+      "slug": "02-turn-and-tip.png",
+      "mime_type": "image/png",
+      "sha256": "c4f5cf9f2b7338c30c62dcd40a19d10e14ff174cfc2c5ee27679ae5c5d946b75",
+      "width": 2760,
+      "height": 2599,
+      "frames": 1,
+      "source_note": "New deterministic raster rendering; exact regular-dodecahedron mesh for geometry plates; existing-model relationships for conceptual map."
+    },
+    {
+      "slug": "03-one-face.png",
+      "mime_type": "image/png",
+      "sha256": "be1f118d191ad0f75e1f1cb3f0d923880ae77edf1eca6739233220810c544f80",
+      "width": 3450,
+      "height": 1472,
+      "frames": 1,
+      "source_note": "New deterministic raster rendering; exact regular-dodecahedron mesh for geometry plates; existing-model relationships for conceptual map."
+    },
+    {
+      "slug": "04-rotation.gif",
+      "mime_type": "image/gif",
+      "sha256": "910b101d86baae5b8bb498a1fc6c18dea17c79e49e21b9e00e32e238547be964",
+      "width": 800,
+      "height": 800,
+      "frames": 130,
+      "source_note": "New deterministic raster rendering; exact regular-dodecahedron mesh for geometry plates; existing-model relationships for conceptual map."
+    },
+    {
+      "slug": "05-conceptual-map.png",
+      "mime_type": "image/png",
+      "sha256": "7c0cd4e31ef680c201429a01a33a55410cbbd7c78984fb3f60d1473a5d99b9ec",
+      "width": 2017,
+      "height": 1173,
+      "frames": 1,
+      "source_note": "New deterministic raster rendering; exact regular-dodecahedron mesh for geometry plates; existing-model relationships for conceptual map."
+    }
+  ],
+  "source_claims": {
+    "geometry": [
+      "https://mathworld.wolfram.com/RegularDodecahedron.html",
+      "https://dmccooey.com/polyhedra/Dodecahedron.html"
+    ],
+    "scaffold": "Calculated from regular dodecahedron mesh and orthographic projection",
+    "teaching_sequence": "Proposed studio design"
+  },
+  "supabase_status": {
+    "status": "saved and verified",
+    "project_id": "frovfhabsverfbkmswzc",
+    "project_name": "Geo + Arts = Innovation",
+    "table": "public.primitive_visual_assets",
+    "row_id": "54b6aeee-bf6c-47a0-907c-d4a2a7032e00",
+    "slug": "learning-to-drawu-dodecahedron-foreshortening-concept-map",
+    "asset_filename": "05-conceptual-map.png",
+    "bytes": 178722,
+    "width": 2017,
+    "height": 1173,
+    "sha256": "7c0cd4e31ef680c201429a01a33a55410cbbd7c78984fb3f60d1473a5d99b9ec",
+    "repository_url": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/learning-to-drawu/06_visual_indices/2026-12-03_dodecahedron_foreshortening/05-conceptual-map.png"
+  }
+}
