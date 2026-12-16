@@ -21,6 +21,8 @@ function Router() {
       <Route path="/learning" component={LearningHub} />
       <Route path="/analytics" component={AnalyticsDashboard} />
       <Route path="/studio" component={StudioPage} />
+      <Route path="/image-studio" component={ImageStudio} />
+      <Route path="/primitive-library" component={PrimitiveLibrary} />
       <Route component={NotFound} />
     </Switch>
   );

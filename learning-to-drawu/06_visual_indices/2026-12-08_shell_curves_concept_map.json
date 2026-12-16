@@ -1,0 +1,148 @@
+{
+  "lesson_id": "2026-12-08-shell-curves",
+  "project": "Learning to Drawu / Line All Richie",
+  "status": "proposed_practice_not_assessed",
+  "user_request": "Create lesson today in getting into like mollusk ocean like shell curvings.",
+  "date_local": "2026-12-08",
+  "timezone": "America/Phoenix",
+  "primary_target": "readable_surface_curvature_and_hollow_space",
+  "material_assumption": "ordinary pen and paper, based on prior stated practice",
+  "learning_cube": {
+    "progression": [
+      "Mark",
+      "Shape",
+      "Volume",
+      "Rotate",
+      "Transform",
+      "Express"
+    ],
+    "skill_fields": [
+      "line control",
+      "primitive forms",
+      "form rotation",
+      "perspective",
+      "shape design",
+      "invention transformation"
+    ],
+    "learning_styles": [
+      "slow analytical study",
+      "fast public practice",
+      "project based integration"
+    ]
+  },
+  "nodes": [
+    "directed_C_curve",
+    "cross_contour",
+    "curved_surface",
+    "near_lip",
+    "far_contour",
+    "cavity",
+    "growing_coil",
+    "shell_form",
+    "controlled_variation",
+    "spatial_readability"
+  ],
+  "relations": [
+    {
+      "subject": "cross_contour",
+      "predicate": "wraps_across",
+      "object": "curved_surface"
+    },
+    {
+      "subject": "near_lip",
+      "predicate": "occludes",
+      "object": "far_contour"
+    },
+    {
+      "subject": "near_lip",
+      "predicate": "bounds",
+      "object": "cavity"
+    },
+    {
+      "subject": "growing_coil",
+      "predicate": "enlarges_while_turning",
+      "object": "shell_form"
+    },
+    {
+      "subject": "controlled_variation",
+      "predicate": "preserves",
+      "object": "spatial_readability"
+    }
+  ],
+  "parallel_progressions": [
+    [
+      "mark",
+      "surface"
+    ],
+    [
+      "opening",
+      "hollow_form"
+    ],
+    [
+      "controlled_form",
+      "expressive_invention"
+    ]
+  ],
+  "existing_uml": {
+    "schema_path": "docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "schema_url": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "relationship_instances": [
+      {
+        "from_role": "lesson",
+        "relation": "stages",
+        "to_role": "construction_recipe"
+      },
+      {
+        "from_role": "visual_asset",
+        "relation": "renders",
+        "to_role": "construction_recipe"
+      }
+    ],
+    "scope": "Lesson-level proposed instances and crosswalk only. Existing schema, canonical primitives, and theory remain unchanged."
+  },
+  "prior_connections": [
+    {
+      "source": "2026-11-27-invented-forms-shared-surface",
+      "relation": "reuses",
+      "concept": "near contour occludes far contour; negative-space boundary"
+    },
+    {
+      "source": "2026-12-03-ribbon-sphere-discussion",
+      "relation": "distinguishes_from",
+      "concept": "surface curvature and strip limitations; not treated as the same geometric problem"
+    },
+    {
+      "source": "2026-11-30-curled-environment-and-motion",
+      "relation": "extends_drawing_application",
+      "concept": "empty space and surrounding contour carry movement"
+    }
+  ],
+  "assessment": "No drawing was supplied; completion, improvement, and mastery are not inferred.",
+  "four_dimensional_mapping": {
+    "X_Granularity": [
+      "mark",
+      "cross-contour",
+      "surface",
+      "shell"
+    ],
+    "Y_Relations": [
+      "wraps",
+      "widens",
+      "occludes",
+      "bounds_opening"
+    ],
+    "Z_Specificity": [
+      "general curved hollow",
+      "shell",
+      "expressive shell"
+    ],
+    "W_Build_Operation": {
+      "build": "reusable teaching asset",
+      "operation": "pen practice"
+    }
+  },
+  "references": [
+    "https://oumnh.web.ox.ac.uk/node/4303936",
+    "https://www.fao.org/4/t0438e/t0438e51.pdf"
+  ]
+}

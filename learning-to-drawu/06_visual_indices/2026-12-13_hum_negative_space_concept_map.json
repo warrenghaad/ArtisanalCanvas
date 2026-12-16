@@ -1,0 +1,532 @@
+{
+  "mapping_version": "1.0.0",
+  "date_local": "2026-12-13",
+  "timezone": "America/Phoenix",
+  "status": "proposed_lesson_instances_not_canon",
+  "project": "Learning to Drawu / Line All Richie",
+  "existing_schema": {
+    "path": "docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "url": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "version": "1.0.0",
+    "scope": "Use existing entity roles and relation names. No schema or canon changes.",
+    "field_note": "canonical_name is the existing schema field name, not a claim that these lesson formulations were adopted as canon."
+  },
+  "repo_targets": {
+    "lesson": "learning-to-drawu/05_drills/2026-12-13_hum_negative_space.md",
+    "concept_map": "learning-to-drawu/06_visual_indices/2026-12-13_hum_negative_space_concept_map.md",
+    "relationship_json": "learning-to-drawu/06_visual_indices/2026-12-13_hum_negative_space_concept_map.json",
+    "chat_record": "learning-to-drawu/08_chat_exports/processed_summaries/2026-12-13_hum-negative-space-study_summary.md",
+    "inbox": "Inbox/2026-12-13_hum_negative_space.md"
+  },
+  "learning_cube": {
+    "parallel_tracks": [
+      "mark control",
+      "spatial construction",
+      "visual meaning"
+    ],
+    "progression": [
+      "Mark",
+      "Measure",
+      "Shape",
+      "Rotate",
+      "Attach",
+      "Transform",
+      "Compose",
+      "Express",
+      "Integrate"
+    ],
+    "skill_fields": [
+      "line control",
+      "figure-ground",
+      "shared contours",
+      "orientation",
+      "pattern construction",
+      "visual notation"
+    ],
+    "learning_styles": [
+      "slow analytical study",
+      "short pen practice",
+      "project-based integration"
+    ]
+  },
+  "entities": [
+    {
+      "id": "lesson:2026-12-13-hum-negative-space",
+      "role": "lesson",
+      "status": "proposed_practice_not_assessed",
+      "best_home": "learning-to-drawu/05_drills/2026-12-13_hum_negative_space.md",
+      "readiness_signals": [
+        "Can compare two simple regions and their shared edge.",
+        "Can identify and preserve chosen landmarks."
+      ],
+      "artifact_lane": "Hum lyric-inspired shared-contour zebra and negative-space lettering; exact artwork not treated as a finished ambigram.",
+      "math_lane": [
+        "connected regions",
+        "shared boundaries",
+        "180-degree rotation",
+        "alternating bands",
+        "defined spatial and composition relations"
+      ],
+      "studio_cycle": "Choose a track; isolate one relation; draw a small version; compare against its criterion; change one variable.",
+      "assessment": {
+        "status": "not_assessed",
+        "observed": "The conversation evidences design reasoning; no user-drawn execution was assessed.",
+        "criteria": [
+          "The white m is a connected letter shape, not two disconnected slots.",
+          "The shared contour still supports the h and the adjacent animal mass.",
+          "The same rotation moves all animal landmarks; the word uses an independent orientation.",
+          "Separate rim origins produce clear alternating bands and gaps.",
+          "A reader can identify position, orientation, and composition from the key."
+        ]
+      }
+    },
+    {
+      "id": "source:user-brief",
+      "role": "source_artifact",
+      "title": "Sami’s Hum visual-logic exploration and corrections",
+      "date_or_range": "2026-12-08 to 2026-12-13",
+      "place_or_people": "Sami; Learning to Drawu / Line All Richie",
+      "carrier": "Conversation and Notion record",
+      "source_url": "https://app.notion.com/p/431410ee31e981ae89d2e698ee21d991",
+      "rights_note": "User-supplied creative direction; preserve attribution and distinguish assistant exercises."
+    },
+    {
+      "id": "source:project-rules",
+      "role": "source_artifact",
+      "title": "Learning to Drawu project instructions",
+      "date_or_range": "Repository state inspected 2026-12-13 America/Phoenix",
+      "place_or_people": "warrenghaad/ArtisanalCanvas",
+      "carrier": "Repository Markdown",
+      "source_url": "https://github.com/warrenghaad/ArtisanalCanvas/blob/main/learning-to-drawu/PROJECT_INSTRUCTIONS.md",
+      "rights_note": "Project instruction source; referenced without altering it."
+    },
+    {
+      "id": "recipe:01",
+      "role": "construction_recipe",
+      "title": "Draw the white gap",
+      "status": "original_proposed_exercise",
+      "ordered_operations": [
+        "Reserve a small connected white m shape.",
+        "Place simple dark polygons around its boundary.",
+        "Shade only those surrounding masses.",
+        "Inspect whether the m stays connected and legible."
+      ],
+      "prerequisites": [
+        "Ordinary pen and paper.",
+        "A small area for repeated trials."
+      ],
+      "verification_tests": [
+        "The white m is a connected letter shape, not two disconnected slots."
+      ],
+      "failure_signals": [
+        "The two white arches separate into isolated holes or the background absorbs the letter."
+      ],
+      "recovery_moves": [
+        "Widen the white connection and simplify the adjacent dark mass; start a fresh small version if needed."
+      ],
+      "curriculum_tracks": [
+        "mark control",
+        "visual meaning"
+      ],
+      "progression_stages": [
+        "Mark",
+        "Shape",
+        "Compose"
+      ]
+    },
+    {
+      "id": "concept:connected_planar_region",
+      "role": "primitive_concept",
+      "status": "working_lesson_concept_not_canon_adoption",
+      "canonical_name": "Connected planar region",
+      "definition": "A planar region whose parts remain connected; here the unmarked m is one connected letter shape.",
+      "dimensionality": "2D drawing with explicit relational interpretation",
+      "invariants": [
+        "The white m remains connected.",
+        "Dark supporting masses bound the white region."
+      ]
+    },
+    {
+      "id": "asset:01",
+      "role": "visual_asset",
+      "slug": "01_draw_the_gap",
+      "mime_type": "image/png",
+      "sha256": "a34532987e20f886d79667925e9221bf55c3f36646a0977e4168478732798866",
+      "width": 2400,
+      "height": 1100,
+      "source_note": "Original teaching diagram; a proposed construction study, not a drawing assessment.",
+      "local_filename": "01_draw_the_gap.png",
+      "library_file_id": "libfile_c7e6971deb088191a69cf629533354be",
+      "external_url": "https://chatgpt.com/library?file_id=libfile_c7e6971deb088191a69cf629533354be&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+      "save_status": "succeeded"
+    },
+    {
+      "id": "recipe:02",
+      "role": "construction_recipe",
+      "title": "Move one corner",
+      "status": "original_proposed_exercise",
+      "ordered_operations": [
+        "Draw a simple angular h boundary beside an animal mass.",
+        "Copy the small arrangement.",
+        "Move one corner in the copy.",
+        "Compare both readings without adding interior detail."
+      ],
+      "prerequisites": [
+        "Ordinary pen and paper.",
+        "A small area for repeated trials."
+      ],
+      "verification_tests": [
+        "The shared contour still supports the h and the adjacent animal mass."
+      ],
+      "failure_signals": [
+        "Improving the letter destroys the animal reading, or vice versa."
+      ],
+      "recovery_moves": [
+        "Return the changed vertex halfway toward its earlier position and compare again."
+      ],
+      "curriculum_tracks": [
+        "mark control",
+        "visual meaning"
+      ],
+      "progression_stages": [
+        "Mark",
+        "Shape",
+        "Transform",
+        "Compose"
+      ]
+    },
+    {
+      "id": "concept:shared_boundary",
+      "role": "primitive_concept",
+      "status": "working_lesson_concept_not_canon_adoption",
+      "canonical_name": "Shared planar boundary",
+      "definition": "One boundary simultaneously belongs to two adjacent regions; here it participates in a letter and an animal reading.",
+      "dimensionality": "2D drawing with explicit relational interpretation",
+      "invariants": [
+        "Both regions retain a common edge.",
+        "One vertex changes at a time."
+      ]
+    },
+    {
+      "id": "asset:02",
+      "role": "visual_asset",
+      "slug": "02_shared_contour",
+      "mime_type": "image/png",
+      "sha256": "32b7c647da8743358f49499da41f086d2972a48281b42d69a358462996b9fbf1",
+      "width": 2400,
+      "height": 1100,
+      "source_note": "Original teaching diagram; a proposed construction study, not a drawing assessment.",
+      "local_filename": "02_shared_contour.png",
+      "library_file_id": "libfile_08f2c47bdaf48191a1f8651f579c5389",
+      "external_url": "https://chatgpt.com/library?file_id=libfile_08f2c47bdaf48191a1f8651f579c5389&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+      "save_status": "succeeded"
+    },
+    {
+      "id": "recipe:03",
+      "role": "construction_recipe",
+      "title": "Rotate the whole scaffold",
+      "status": "original_proposed_exercise",
+      "ordered_operations": [
+        "Build a toy equid from a torso, straight legs, neck, and head wedge.",
+        "Mark muzzle, eye, crown, and hoof landmarks.",
+        "Rotate the entire scaffold exactly 180 degrees.",
+        "Keep the separately defined lettering frame upright."
+      ],
+      "prerequisites": [
+        "Ordinary pen and paper.",
+        "A small area for repeated trials."
+      ],
+      "verification_tests": [
+        "The same rotation moves all animal landmarks; the word uses an independent orientation."
+      ],
+      "failure_signals": [
+        "Only the muzzle points down while the head landmarks retain an ordinary upright arrangement."
+      ],
+      "recovery_moves": [
+        "Rotate the paper or the complete scaffold and copy the transformed landmark relationships."
+      ],
+      "curriculum_tracks": [
+        "spatial construction"
+      ],
+      "progression_stages": [
+        "Shape",
+        "Rotate",
+        "Attach"
+      ]
+    },
+    {
+      "id": "concept:half_turn",
+      "role": "primitive_concept",
+      "status": "working_lesson_concept_not_canon_adoption",
+      "canonical_name": "Half-turn rotation",
+      "definition": "A rigid 180-degree rotation about a selected center, applied to every point of the toy equid scaffold.",
+      "dimensionality": "2D drawing with explicit relational interpretation",
+      "invariants": [
+        "Pairwise distances and shape remain unchanged.",
+        "All landmarks receive the same rotation.",
+        "The independent word frame stays upright."
+      ]
+    },
+    {
+      "id": "asset:03",
+      "role": "visual_asset",
+      "slug": "03_rotate_whole_scaffold",
+      "mime_type": "image/png",
+      "sha256": "ec45b3f17b99bc927ea96860ba93b9ecebe69950ace971f2466dc93c587a58c5",
+      "width": 2400,
+      "height": 1100,
+      "source_note": "Original teaching diagram; a proposed construction study, not a drawing assessment.",
+      "local_filename": "03_rotate_whole_scaffold.png",
+      "library_file_id": "libfile_ac0efc0d330c819181c7b1b77e56a5fa",
+      "external_url": "https://chatgpt.com/library?file_id=libfile_ac0efc0d330c819181c7b1b77e56a5fa&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+      "save_status": "succeeded"
+    },
+    {
+      "id": "recipe:04",
+      "role": "construction_recipe",
+      "title": "Sun-rim band routing",
+      "status": "original_proposed_exercise",
+      "ordered_operations": [
+        "Draw a small octagonal solar boundary.",
+        "Mark distinct origins along its rim.",
+        "Route paired straight segments outward.",
+        "Alternate dark bands and unmarked channels.",
+        "Inspect spacing and continuity before introducing curves."
+      ],
+      "prerequisites": [
+        "Ordinary pen and paper.",
+        "A small area for repeated trials."
+      ],
+      "verification_tests": [
+        "Separate rim origins produce clear alternating bands and gaps."
+      ],
+      "failure_signals": [
+        "Lines collapse into a central knot, or neighboring gaps disappear."
+      ],
+      "recovery_moves": [
+        "Reduce the number of bands, spread their origins, and widen the narrowest channel."
+      ],
+      "curriculum_tracks": [
+        "mark control",
+        "spatial construction",
+        "visual meaning"
+      ],
+      "progression_stages": [
+        "Mark",
+        "Measure",
+        "Shape",
+        "Transform",
+        "Compose"
+      ]
+    },
+    {
+      "id": "concept:alternating_band_field",
+      "role": "primitive_concept",
+      "status": "working_lesson_concept_not_canon_adoption",
+      "canonical_name": "Alternating planar band field",
+      "definition": "An arrangement of bounded bands and intervening channels beginning at distinct sites on an octagonal solar boundary.",
+      "dimensionality": "2D drawing with explicit relational interpretation",
+      "invariants": [
+        "Origins are distinct sites on the rim.",
+        "Dark bands alternate with light gaps.",
+        "Straight segments establish the first construction."
+      ]
+    },
+    {
+      "id": "asset:04",
+      "role": "visual_asset",
+      "slug": "04_sun_rim_bands",
+      "mime_type": "image/png",
+      "sha256": "8b84639500f9000f9cfb483e7cd6264016493c79a2bc4b586484e6df656d08bb",
+      "width": 2400,
+      "height": 1100,
+      "source_note": "Original teaching diagram; a proposed construction study, not a drawing assessment.",
+      "local_filename": "04_sun_rim_bands.png",
+      "library_file_id": "libfile_73da2be3af0481918e50e79a8b46ecfe",
+      "external_url": "https://chatgpt.com/library?file_id=libfile_73da2be3af0481918e50e79a8b46ecfe&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+      "save_status": "succeeded"
+    },
+    {
+      "id": "recipe:05",
+      "role": "construction_recipe",
+      "title": "Draw the relationship",
+      "status": "original_proposed_exercise",
+      "ordered_operations": [
+        "Choose a visible spatial reference.",
+        "Mark the leftward position and local orientation separately.",
+        "Relate the zebra to its constituent forms.",
+        "Write an explicit key for any custom symbol.",
+        "Read the relation sequence before arranging it artistically."
+      ],
+      "prerequisites": [
+        "Ordinary pen and paper.",
+        "A small area for repeated trials."
+      ],
+      "verification_tests": [
+        "A reader can identify position, orientation, and composition from the key."
+      ],
+      "failure_signals": [
+        "A familiar-looking symbol is decorative or silently changes meaning."
+      ],
+      "recovery_moves": [
+        "Define the symbol in the key, or replace it with a clearly named relation."
+      ],
+      "curriculum_tracks": [
+        "spatial construction",
+        "visual meaning"
+      ],
+      "progression_stages": [
+        "Measure",
+        "Rotate",
+        "Compose",
+        "Express",
+        "Integrate"
+      ]
+    },
+    {
+      "id": "concept:spatial_compositional_relations",
+      "role": "primitive_concept",
+      "status": "working_lesson_concept_not_canon_adoption",
+      "canonical_name": "Spatial and compositional relations",
+      "definition": "Defined relations separating position, orientation relative to a frame, and constitution from component forms.",
+      "dimensionality": "2D drawing with explicit relational interpretation",
+      "invariants": [
+        "Position is distinct from orientation.",
+        "Composition is distinct from implication.",
+        "Every custom symbol has an explicit key."
+      ]
+    },
+    {
+      "id": "asset:05",
+      "role": "visual_asset",
+      "slug": "05_draw_the_relation",
+      "mime_type": "image/png",
+      "sha256": "7eaddff57fe736185fb459d1593cab14146ae8b6861007f57b8dd45ef943f944",
+      "width": 2400,
+      "height": 1100,
+      "source_note": "Original teaching diagram; a proposed construction study, not a drawing assessment.",
+      "local_filename": "05_draw_the_relation.png",
+      "library_file_id": "libfile_4decd2e11b888191b74b57d47b9676d9",
+      "external_url": "https://chatgpt.com/library?file_id=libfile_4decd2e11b888191b74b57d47b9676d9&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+      "save_status": "succeeded"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "uses",
+      "object": "source:user-brief"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "uses",
+      "object": "source:project-rules"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "stages",
+      "object": "recipe:01"
+    },
+    {
+      "subject": "asset:01",
+      "predicate": "renders",
+      "object": "recipe:01"
+    },
+    {
+      "subject": "recipe:01",
+      "predicate": "constructs",
+      "object": "concept:connected_planar_region"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "stages",
+      "object": "recipe:02"
+    },
+    {
+      "subject": "asset:02",
+      "predicate": "renders",
+      "object": "recipe:02"
+    },
+    {
+      "subject": "recipe:02",
+      "predicate": "constructs",
+      "object": "concept:shared_boundary"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "stages",
+      "object": "recipe:03"
+    },
+    {
+      "subject": "asset:03",
+      "predicate": "renders",
+      "object": "recipe:03"
+    },
+    {
+      "subject": "recipe:03",
+      "predicate": "constructs",
+      "object": "concept:half_turn"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "stages",
+      "object": "recipe:04"
+    },
+    {
+      "subject": "asset:04",
+      "predicate": "renders",
+      "object": "recipe:04"
+    },
+    {
+      "subject": "recipe:04",
+      "predicate": "constructs",
+      "object": "concept:alternating_band_field"
+    },
+    {
+      "subject": "lesson:2026-12-13-hum-negative-space",
+      "predicate": "stages",
+      "object": "recipe:05"
+    },
+    {
+      "subject": "asset:05",
+      "predicate": "renders",
+      "object": "recipe:05"
+    },
+    {
+      "subject": "recipe:05",
+      "predicate": "constructs",
+      "object": "concept:spatial_compositional_relations"
+    }
+  ],
+  "feedback": {
+    "storage": "lesson.assessment and construction_recipe verification_tests/failure_signals/recovery_moves",
+    "note": "The source schema has no feedback relation; none is invented here."
+  },
+  "provenance": {
+    "user_brief": "https://app.notion.com/p/431410ee31e981ae89d2e698ee21d991",
+    "local_progression_source": "/workspace/scratch/8b829383cf71/project_sources/07-Curriculum-Progression-.txt",
+    "source_status": "The uploaded progression informs the exercise design; external scholarly claims require their own cited sources."
+  },
+  "constraints": [
+    "The m is a connected negative shape, not two disconnected slots.",
+    "The negative spaces between dark/silver leg masses carry the m reading.",
+    "All animal landmarks rotate together; lettering orientation is independent.",
+    "Sun-rim origins stay distinct; straight segments precede curved refinements.",
+    "Custom logical notation requires an explicit key.",
+    "The current artwork is not certified as a rotational ambigram."
+  ],
+  "publication": {
+    "graphics": "Standalone saved PNGs; repository documents link to their native permanent URLs. Do not duplicate image bytes in the repository.",
+    "supabase": "No target project or bucket verified; no Supabase writes performed."
+  },
+  "concept_map_artifact": {
+    "local_filename": "06_curriculum_map.png",
+    "mime_type": "image/png",
+    "width": 3000,
+    "height": 2100,
+    "sha256": "c692c38ad5685afc10dc9812dd6efe1f0d8a26ceffa27857b8eef8013a0a0640",
+    "save_status": "succeeded",
+    "external_url": "https://chatgpt.com/library?file_id=libfile_ab34d08f2e408191a3c30b309952cc8a&account_id=7be307d8-27a8-4a78-9b21-bb728c432de7",
+    "library_file_id": "libfile_ab34d08f2e408191a3c30b309952cc8a"
+  }
+}
