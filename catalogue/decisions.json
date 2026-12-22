@@ -45,7 +45,7 @@
     "id": "figma-plus-storybook",
     "date": "2026-11-26",
     "statement": "The tier 1 template is one combined Figma file (made by Claude through the Figma connector) plus a Storybook of built components linked to its frames.",
-    "state": "approved",
+    "state": "superseded",
     "decidedBy": "owner",
     "source": "Claude Code conversation 2026-11-26"
   },
@@ -93,21 +93,31 @@
     "source": "catalogue/RECONCILIATION.md C6, C7"
   },
   {
-    "id": "eventual-sale",
-    "date": "2026-11-28",
-    "statement": "ArtisanalCanvas should eventually run independently and be sold to individual adult learners, schools or districts, and individual teachers; selling is not a current concern.",
-    "rationale": "Owner: \"Ultimately i want the app to run independently... this is something that i would want to sell\" and \"all of the above. the sellable aspect of isn’t a concern right now. but eventually it will be.\"",
+    "id": "replit-combines-figma",
+    "date": "2026-11-30",
+    "statement": "Replit builds the eTextbook template, including combining the Figma eTextbook with the Card Stack design. The template is built as Storybook components linked to the design frames.",
+    "rationale": "Owner: \"I've stated that replit will build combined the figma textbook and canvas.\"",
     "state": "approved",
     "decidedBy": "owner",
-    "source": "Claude Code conversation 2026-11-28"
+    "source": "Claude Code conversation 2026-11-30",
+    "supersedes": "figma-plus-storybook"
   },
   {
-    "id": "dont-block-sellability",
-    "date": "2026-11-28",
-    "statement": "Current build choices must not make the later sellable version harder: do not deepen the shared demo account, keep each user’s data separable, and prefer services that can later provide accounts and storage.",
-    "rationale": "Follows from eventual-sale without making selling a current task.",
-    "state": "proposed",
-    "decidedBy": "claude",
-    "source": "catalogue-kit/CONSIDERATIONS.md §2.5"
+    "id": "selling-out-of-scope",
+    "date": "2026-11-30",
+    "statement": "Selling is out of scope. The catalogue is built to work out how to merge ArtisanalCanvas; nothing in the current work depends on selling.",
+    "rationale": "Owner: \"selling doesn't matter right now. The only thing that needs to be built is the catalogue... What we are doing right now is not consequential on anything having to do with selling the app.\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-30"
+  },
+  {
+    "id": "adaptive-etextbook-template",
+    "date": "2026-11-30",
+    "statement": "The eTextbook template is adaptive: research agents work out what an eTextbook needs (first from its functionality, then from its content), layouts and interactions are chosen automatically from collected libraries with stated reasons, images are prepared and placed into each card shape, and vision AI identifies what an image shows and what information is missing.",
+    "rationale": "Owner: \"You need to add auto layout for information. you need to add image editing for image placement into the different cards. There needs to be a vision AI tha can identify what information needs to be there. There needs to be agents that either research the needs any type of etextbook: first triggered by functionality, second by need of the app or the information that is populating the etextbook, there need to be directions on amassing different layouts and knowing when to use what, what interactivity is needed\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-30 (plan approved)"
   }
 ]
