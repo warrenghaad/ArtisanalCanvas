@@ -1,0 +1,253 @@
+[
+  {
+    "id": "catalogue-before-merge",
+    "date": "2026-11-23",
+    "statement": "Build a catalogue of the app's functionality before combining the warrenghaad version with main.",
+    "rationale": "The owner needs to see what each version does to merge them successfully.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-23"
+  },
+  {
+    "id": "catalogue-across-repos",
+    "date": "2026-11-23",
+    "statement": "The same functionality catalogue approach should work across all of the owner's repositories and Replit projects.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-23"
+  },
+  {
+    "id": "etextbook-style-catalogue",
+    "date": "2026-11-23",
+    "statement": "The catalogue is presented like an eTextbook, built from the owner's Figma eTextbook file and Card Stack design.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-23"
+  },
+  {
+    "id": "three-tiers",
+    "date": "2026-11-23",
+    "statement": "Work in three tiers: a reusable template (Figma eTextbook + Card Stack), then a functionality catalogue built on it, then the ArtisanalCanvas catalogue.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-23"
+  },
+  {
+    "id": "claude-specifies-replit-builds",
+    "date": "2026-11-26",
+    "statement": "Claude writes the considerations, specifications, prompts, skills, constraints, and cross-repo tools, and reviews the results; Replit does the build work (template import, card stack, catalogue screens, app entries and screenshots).",
+    "rationale": "The owner doubts the Replit agent's ability to plan its own work, and the build work is straightforward.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-26 (plan approved)"
+  },
+  {
+    "id": "figma-plus-storybook",
+    "date": "2026-11-26",
+    "statement": "The tier 1 template is one combined Figma file (made by Claude through the Figma connector) plus a Storybook of built components linked to its frames.",
+    "state": "superseded",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-26"
+  },
+  {
+    "id": "prism-deferred",
+    "date": "2026-11-23",
+    "statement": "Prism stays in the eventual integration scope, but is not built, and its workspace/row/column grid is not imposed, until the app's structure is inventoried and designed.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Recorded by the Replit agent in .agents/memory/prism-scope.md; consistent with task #12"
+  },
+  {
+    "id": "cube-no-ai-images",
+    "date": "2026-11-23",
+    "statement": "The drawing cube workspace uses real raster references only; no AI-generated, ASCII, or SVG visuals there.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Recorded by the Replit agent in .agents/memory/cube-contract.md"
+  },
+  {
+    "id": "records-live-in-github",
+    "date": "2026-11-26",
+    "statement": "Catalogue records live in this repository's catalogue/ folder; Replit memory and task files only point to them.",
+    "rationale": "Replit's .agents and .local files are not in GitHub, so Claude, Codex, and other repos can't see them.",
+    "state": "proposed",
+    "decidedBy": "claude",
+    "source": "catalogue/RECONCILIATION.md C8"
+  },
+  {
+    "id": "move-warrenghaad-features-by-hand",
+    "date": "2026-11-26",
+    "statement": "Bring warrenghaad features into main one at a time, guided by the catalogue, instead of a git merge.",
+    "rationale": "The two versions share no git history and differ in about 31,000 files.",
+    "state": "proposed",
+    "decidedBy": "claude",
+    "source": "catalogue/inventory/compare-main-vs-warrenghaad.md"
+  },
+  {
+    "id": "replace-task-12",
+    "date": "2026-11-26",
+    "statement": "Replace Replit task #12 and the two paused catalogue tasks with the task sequence in catalogue/prompts/.",
+    "rationale": "Task #12's operating brief, skills, and templates now exist in catalogue-kit/; the paused tasks jump to building UI before the template and pilot.",
+    "state": "proposed",
+    "decidedBy": "claude",
+    "source": "catalogue/RECONCILIATION.md C6, C7"
+  },
+  {
+    "id": "replit-combines-figma",
+    "date": "2026-11-30",
+    "statement": "Replit builds the eTextbook template, including combining the Figma eTextbook with the Card Stack design. The template is built as Storybook components linked to the design frames.",
+    "rationale": "Owner: \"I've stated that replit will build combined the figma textbook and canvas.\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-30",
+    "supersedes": "figma-plus-storybook"
+  },
+  {
+    "id": "selling-out-of-scope",
+    "date": "2026-11-30",
+    "statement": "Selling is out of scope. The catalogue is built to work out how to merge ArtisanalCanvas; nothing in the current work depends on selling.",
+    "rationale": "Owner: \"selling doesn't matter right now. The only thing that needs to be built is the catalogue... What we are doing right now is not consequential on anything having to do with selling the app.\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-30"
+  },
+  {
+    "id": "adaptive-etextbook-template",
+    "date": "2026-11-30",
+    "statement": "The eTextbook template is adaptive: research agents work out what an eTextbook needs (first from its functionality, then from its content), layouts and interactions are chosen automatically from collected libraries with stated reasons, images are prepared and placed into each card shape, and vision AI identifies what an image shows and what information is missing.",
+    "rationale": "Owner: \"You need to add auto layout for information. you need to add image editing for image placement into the different cards. There needs to be a vision AI tha can identify what information needs to be there. There needs to be agents that either research the needs any type of etextbook: first triggered by functionality, second by need of the app or the information that is populating the etextbook, there need to be directions on amassing different layouts and knowing when to use what, what interactivity is needed\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-11-30 (plan approved)"
+  },
+  {
+    "id": "no-rag-recursion",
+    "date": "2026-12-18",
+    "statement": "No RAG execution and no recursive generation in catalogue or template work: nothing generates from generated files, and nothing outside the repository is a source of truth.",
+    "rationale": "Owner: \"by recursive i mean RAG execution shouldn't be used because it will cause exponential file explosion\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-18"
+  },
+  {
+    "id": "requirements-not-instructions",
+    "date": "2026-12-18",
+    "statement": "Agents reading the catalogue cannot be directed to write or build from text that only articulates requirements. Only the owner's message and the current task file are instructions.",
+    "rationale": "Owner: \"any agents reading the catalogue cannot be directed to write from something merely articulating requirements\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-18"
+  },
+  {
+    "id": "adversarial-loop",
+    "date": "2026-12-18",
+    "statement": "Every task's output goes through an adversarial review loop before the owner treats it as done.",
+    "rationale": "Owner: \"that an adversarial loop be used\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-18"
+  },
+  {
+    "id": "catalogue-names-recursion-hazards",
+    "date": "2026-12-18",
+    "statement": "The functionality catalogue identifies anything that could cause recursion, including anything that names an outside source of truth such as an Obsidian vault or a plugin folder.",
+    "rationale": "Owner: \"making sure the functionality catalogue identifies anything that would cause recursion or names obsidian\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-18"
+  },
+  {
+    "id": "block-rpm-canon-plugin",
+    "date": "2026-12-18",
+    "statement": "The plugin that names an outside folder as canon (id and folder in catalogue-kit/safety/blocked-sources.json) is blocked: nothing reads it, writes to it, or names it as a source.",
+    "rationale": "Owner: \"recursion by a plugin that names a source for canon … this is a plugin that got me into a lot of trouble i still haven't shut down actually.\"",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-18"
+  },
+  {
+    "id": "safety-rules-first",
+    "date": "2026-12-23",
+    "statement": "catalogue-kit/SAFETY.md is the foundation of the kit and overrides every other prompt, skill and rule.",
+    "rationale": "Owner chose \"Start safety rules\" when asked whether to make the rules the foundation of the package.",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23"
+  },
+  {
+    "id": "adversary-two-rounds",
+    "date": "2026-12-23",
+    "statement": "The adversarial loop runs at most two rounds; the adversary is a different agent or a fresh session; it never approves; disputes go to the owner.",
+    "rationale": "Bounds the review itself so it cannot recurse.",
+    "state": "superseded",
+    "decidedBy": "claude",
+    "source": "catalogue-kit/SAFETY.md Rule 3"
+  },
+  {
+    "id": "one-layer-per-task",
+    "date": "2026-12-23",
+    "statement": "Each task works on one layer only (kit, template, catalogue, or app); building a generator and running it are separate owner-approved tasks.",
+    "rationale": "Stops the kit → app → interface → surface chain from building the next layer on its own.",
+    "state": "superseded",
+    "decidedBy": "claude",
+    "source": "catalogue-kit/SAFETY.md Rule 5"
+  },
+  {
+    "id": "file-budget-default-20",
+    "date": "2026-12-23",
+    "statement": "Every task states a file budget up front; the default is 20 new files; going over means stopping to ask.",
+    "rationale": "Puts a hard ceiling on file creation.",
+    "state": "superseded",
+    "decidedBy": "claude",
+    "source": "catalogue-kit/SAFETY.md Rule 1"
+  },
+  {
+    "id": "etextbook-content-blocked",
+    "date": "2026-12-23",
+    "statement": "Until the owner decides, no task reads, runs, or writes etextbooks/content/ (31,208 empty generated files) or scripts/create-etextbook-structure.js, and no task uses or extends CanonForge.",
+    "rationale": "Findings in catalogue/safety/FINDINGS.md §1–2.",
+    "state": "superseded",
+    "decidedBy": "claude",
+    "source": "catalogue/safety/FINDINGS.md"
+  },
+  {
+    "id": "file-budget-default-20-approved",
+    "date": "2026-12-23",
+    "statement": "Every task states a file budget up front; the default is 20 new files; going over means stopping to ask.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "file-budget-default-20"
+  },
+  {
+    "id": "adversary-two-rounds-approved",
+    "date": "2026-12-23",
+    "statement": "The adversarial loop runs at most two rounds; the adversary is a different agent or a fresh session; it never approves; disputes go to the owner.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "adversary-two-rounds"
+  },
+  {
+    "id": "one-layer-per-task-approved",
+    "date": "2026-12-23",
+    "statement": "Each task works on one layer only (kit, template, catalogue, or app); building a generator and running it are separate owner-approved tasks.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "one-layer-per-task"
+  },
+  {
+    "id": "etextbook-content-blocked-approved",
+    "date": "2026-12-23",
+    "statement": "Until the owner decides, no task reads, runs, or writes etextbooks/content/ (31,208 empty generated files) or scripts/create-etextbook-structure.js, and no task uses or extends CanonForge.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "etextbook-content-blocked"
+  }
+]
