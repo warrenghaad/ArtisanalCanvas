@@ -179,7 +179,7 @@
     "date": "2026-12-23",
     "statement": "The adversarial loop runs at most two rounds; the adversary is a different agent or a fresh session; it never approves; disputes go to the owner.",
     "rationale": "Bounds the review itself so it cannot recurse.",
-    "state": "proposed",
+    "state": "superseded",
     "decidedBy": "claude",
     "source": "catalogue-kit/SAFETY.md Rule 3"
   },
@@ -188,7 +188,7 @@
     "date": "2026-12-23",
     "statement": "Each task works on one layer only (kit, template, catalogue, or app); building a generator and running it are separate owner-approved tasks.",
     "rationale": "Stops the kit → app → interface → surface chain from building the next layer on its own.",
-    "state": "proposed",
+    "state": "superseded",
     "decidedBy": "claude",
     "source": "catalogue-kit/SAFETY.md Rule 5"
   },
@@ -197,7 +197,7 @@
     "date": "2026-12-23",
     "statement": "Every task states a file budget up front; the default is 20 new files; going over means stopping to ask.",
     "rationale": "Puts a hard ceiling on file creation.",
-    "state": "proposed",
+    "state": "superseded",
     "decidedBy": "claude",
     "source": "catalogue-kit/SAFETY.md Rule 1"
   },
@@ -206,8 +206,48 @@
     "date": "2026-12-23",
     "statement": "Until the owner decides, no task reads, runs, or writes etextbooks/content/ (31,208 empty generated files) or scripts/create-etextbook-structure.js, and no task uses or extends CanonForge.",
     "rationale": "Findings in catalogue/safety/FINDINGS.md §1–2.",
-    "state": "proposed",
+    "state": "superseded",
     "decidedBy": "claude",
     "source": "catalogue/safety/FINDINGS.md"
+  },
+  {
+    "id": "file-budget-default-20-approved",
+    "date": "2026-12-23",
+    "statement": "Every task states a file budget up front; the default is 20 new files; going over means stopping to ask.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "file-budget-default-20"
+  },
+  {
+    "id": "adversary-two-rounds-approved",
+    "date": "2026-12-23",
+    "statement": "The adversarial loop runs at most two rounds; the adversary is a different agent or a fresh session; it never approves; disputes go to the owner.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "adversary-two-rounds"
+  },
+  {
+    "id": "one-layer-per-task-approved",
+    "date": "2026-12-23",
+    "statement": "Each task works on one layer only (kit, template, catalogue, or app); building a generator and running it are separate owner-approved tasks.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "one-layer-per-task"
+  },
+  {
+    "id": "etextbook-content-blocked-approved",
+    "date": "2026-12-23",
+    "statement": "Until the owner decides, no task reads, runs, or writes etextbooks/content/ (31,208 empty generated files) or scripts/create-etextbook-structure.js, and no task uses or extends CanonForge.",
+    "rationale": "Owner approved the proposal: \"Approve all four\".",
+    "state": "approved",
+    "decidedBy": "owner",
+    "source": "Claude Code conversation 2026-12-23",
+    "supersedes": "etextbook-content-blocked"
   }
 ]
