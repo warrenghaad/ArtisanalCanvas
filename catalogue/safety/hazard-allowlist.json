@@ -1,0 +1,77 @@
+[
+  {
+    "file": "catalogue-kit/scripts/inventory.ts",
+    "rule": "spawn-or-schedule",
+    "reason": "Runs read-only git commands (ls-tree, show) once per call. Starts nothing that keeps running."
+  },
+  {
+    "file": "catalogue-kit/scripts/validate.ts",
+    "rule": "spawn-or-schedule",
+    "reason": "Runs read-only git commands once per call."
+  },
+  {
+    "file": "catalogue-kit/scripts/validate.ts",
+    "rule": "list-then-write",
+    "reason": "Lists entry files; writes at most one file, and only with --export."
+  },
+  {
+    "file": "catalogue/decisions.json",
+    "rule": "instruction-in-data",
+    "reason": "An owner quote kept as a decision's rationale. It is data, not a task (SAFETY.md Rule 2)."
+  },
+  {
+    "file": "catalogue/inventory/main.json",
+    "rule": "canon-pipeline",
+    "reason": "The inventory lists file names; it mentions canon-keeper.toml by name only."
+  },
+  {
+    "file": "catalogue/inventory/compare-main-vs-warrenghaad.md",
+    "rule": "canon-pipeline",
+    "reason": "Generated comparison listing file names only."
+  },
+  {
+    "file": "catalogue/sources.json",
+    "rule": "canon-pipeline",
+    "reason": "The source ledger names the CanonForge document as a source to inspect."
+  },
+  {
+    "file": "catalogue-kit/OPERATING_MODEL.md",
+    "rule": "rag",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue-kit/prompts/lead-agent.md",
+    "rule": "rag",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/prompts/replit-lead-agent.md",
+    "rule": "rag",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/prompts/replit-lead-agent.md",
+    "rule": "canon-pipeline",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/decisions.json",
+    "rule": "rag",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/decisions.json",
+    "rule": "canon-source",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/decisions.json",
+    "rule": "canon-pipeline",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue/decisions.json",
+    "rule": "ingest-generate",
+    "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  }
+]

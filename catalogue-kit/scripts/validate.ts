@@ -136,6 +136,11 @@ console.log(`  stage: ${config?.stage ?? "?"}`);
 console.log(`  entries: ${entries.length} ${JSON.stringify(counts(entries.map((e) => e.status.state)))}`);
 console.log(`  sources: ${sources.length} ${JSON.stringify(counts(sources.map((s) => s.state)))}`);
 console.log(`  decisions: ${decisions.length} ${JSON.stringify(counts(decisions.map((d) => d.state)))}`);
+const hazards = entries.flatMap((e) => e.hazards.map((h) => ({ id: e.id, ...h })));
+console.log(`  hazards: ${hazards.length} ${JSON.stringify(counts(hazards.map((h) => h.severity)))}`);
+for (const h of hazards.filter((h) => h.severity === "blocking")) {
+  console.log(`  BLOCKING HAZARD: ${h.id} — ${h.kind}: ${h.note} (no build may use this function until the owner decides; see SAFETY.md)`);
+}
 for (const w of warnings) console.log(`  warn: ${w}`);
 for (const r of recheck) console.log(`  recheck: ${r}`);
 for (const er of errors) console.log(`  ERROR: ${er}`);

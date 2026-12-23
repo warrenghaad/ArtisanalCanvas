@@ -1,0 +1,12 @@
+{
+  "note": "Sources nothing may read from, write to, or name as a source of truth. A match is always blocking. Only the owner adds or removes rows. See catalogue-kit/SAFETY.md.",
+  "blocked": [
+    {
+      "id": "rpm-canon-plugin",
+      "patterns": ["plugin_01W67RKg6a62SLxnb3pehtq5", "MUSIC TOOL+SKILL_CLAUDE OUTPUTS/rpm"],
+      "reason": "A plugin that named an outside folder as its canon and kept generating from it. The owner reports it caused serious trouble and is not yet shut down.",
+      "addedBy": "owner",
+      "date": "2026-12-18"
+    }
+  ]
+}

@@ -48,9 +48,10 @@ Draft v0.1. Test it on the pilot (three entries) before relying on it broadly.
    - `not-built`: no implementation in the inspected source
    - `not-verified`: something exists, nobody exercised it (the default)
 7. **Watch for hollow UI.** Hard-coded counts, randomized progress, placeholder text, and buttons with no handler go into `status.note` as limitations, never into the catalogue as facts.
-8. **Record conflicts.** If a document says one thing and the code does another, keep both as evidence (`stated` vs `direct`/`indirect`) and add an open question.
-9. **Update the ledger** row for every source you touched, with date, scope, and limitations.
-10. **Validate:** `npx tsx catalogue-kit/scripts/validate.ts catalogue`
+8. **Ask the hazard question for every function** (SAFETY.md Rule 4). Does it retrieve and generate? Feed its output back in? Name an outside source of truth? Write outside the repo? Rewrite instructions? Start agents or schedules? Create files with no fixed limit? Record each as a `hazards` item, with evidence. If none apply, record `[]`. Run `npx tsx catalogue-kit/scripts/scan-hazards.ts` and read every finding that touches the function. **Never run a function that has a hazard to "exercise" it**; trace its code instead.
+9. **Record conflicts.** If a document says one thing and the code does another, keep both as evidence (`stated` vs `direct`/`indirect`) and add an open question.
+10. **Update the ledger** row for every source you touched, with date, scope, and limitations.
+11. **Validate:** `npx tsx catalogue-kit/scripts/validate.ts catalogue`
 
 ## Outputs
 

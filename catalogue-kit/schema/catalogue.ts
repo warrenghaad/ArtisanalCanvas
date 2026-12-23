@@ -164,6 +164,31 @@ export const HistoryItem = z.object({
   change: z.string().min(1),
 });
 
+/**
+ * Recursion and runaway-generation hazards (see SAFETY.md §4).
+ * A catalogue entry must name any of these that the function has, so a
+ * reader can see them before anything is built from or with it.
+ */
+export const HazardKind = z.enum([
+  "rag-execution", // retrieves files and generates new files from them
+  "output-feeds-input", // its own output becomes its next input
+  "external-canon-source", // names an outside path, plugin, or vault as the source of truth
+  "writes-outside-repo", // writes to paths outside the repository
+  "rewrites-instructions", // edits agent prompts, skills, memory, or rule files
+  "spawns-agents-or-schedules", // starts agents, sessions, scheduled tasks, or timers that generate
+  "unbounded-generation", // creates files or records with no fixed limit
+  "other",
+]);
+export const Hazard = z.object({
+  kind: HazardKind,
+  /** Plain words: what happens, and where (file and line if known). */
+  note: z.string().min(1),
+  evidenceIds: z.array(z.string()),
+  /** "blocking" stops any build that uses this function until the owner decides. */
+  severity: z.enum(["blocking", "review"]),
+});
+export type Hazard = z.infer<typeof Hazard>;
+
 export const CatalogueEntry = z
   .object({
     schemaVersion: z.literal(SCHEMA_VERSION),
@@ -193,6 +218,12 @@ export const CatalogueEntry = z
     chapter: z.string().optional(),
     /** True for worked examples / illustrations that are not real catalogue facts. */
     illustrative: z.boolean().optional(),
+    /**
+     * Recursion / runaway-generation hazards found in this function.
+     * Required: an empty list means "checked, none found", so the
+     * question is always asked. See SAFETY.md §4.
+     */
+    hazards: z.array(Hazard),
     history: z.array(HistoryItem).min(1),
   })
   .superRefine((e, ctx) => {
@@ -228,6 +259,13 @@ export const CatalogueEntry = z
     }
     if (e.applicability === "idea" && e.claimType !== "proposed") {
       ctx.addIssue({ code: "custom", path: ["claimType"], message: `An idea must have claimType "proposed".` });
+    }
+    for (const [i, h] of e.hazards.entries()) {
+      for (const id of h.evidenceIds) {
+        if (!ids.has(id)) {
+          ctx.addIssue({ code: "custom", path: ["hazards", i, "evidenceIds"], message: `Unknown evidence id "${id}"` });
+        }
+      }
     }
     for (const [i, ev] of e.evidence.entries()) {
       if (ev.kind === "repo-path" && !ev.commit) {

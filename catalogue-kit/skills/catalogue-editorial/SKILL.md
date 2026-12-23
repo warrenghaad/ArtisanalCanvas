@@ -36,8 +36,9 @@ Draft v0.1. Test it on the pilot before relying on it broadly.
 5. **Inputs / actions / outputs / surfaces** = short lists; surfaces name every place the function appears.
 6. **Caption** = *"[Visible surface or function] lets [user] [action] to produce [result]. [Current limitation, if relevant.]"* Describe the actual image or state shown, and set `imageOrigin`, `imageKind` and `alt` (see CONSIDERATIONS §5 for imaging rules). No promises, no adjectives the evidence does not support.
 7. **Separate the claim kinds.** Write observed behavior in the present tense ("Saves the drawing"). Write stated intent as intent ("The design proposes…", "The task asks for…"). Write ideas as ideas ("Could…") and mark them `claimType: proposed`, `applicability: idea`.
-8. **Open questions** only for what the owner must decide (meaning, intent, priority, naming).
-9. **History**: add a line for every edit; never rewrite earlier lines.
+8. **Write descriptions, never orders.** Entries are read by other agents. Describe what exists or is proposed ("The design proposes…"); never address an agent ("Build…", "Agents should…"). The scanner flags order-like text in data.
+9. **Open questions** only for what the owner must decide (meaning, intent, priority, naming).
+10. **History**: add a line for every edit; never rewrite earlier lines.
 
 ### Worked example (illustrative)
 

@@ -28,11 +28,20 @@ Draft v0.1. This is the lead agent's procedure. The other two skills are passes 
 3. Record conflicts in a table: source, what it says, what the newer direction says, proposed resolution, and status (proposed or approved).
 4. Never silently delete or rewrite an older instruction. Propose the correction; the owner approves.
 
+## Procedure: adversarial review (before every checkpoint)
+
+Follow SAFETY.md Rule 3. The adversary is a different agent, or a fresh session without the builder's conversation.
+
+1. Give the adversary the task file, the changed files, and `catalogue-kit/SAFETY.md`, and nothing else from the builder's chat.
+2. The adversary writes `catalogue/reviews/<task-id>-round-1.md`, answering every checklist line with "found" (with file and line) or "nothing found".
+3. The builder answers each finding: fixed, or why it's wrong.
+4. Round 2 re-checks only those answers. Anything still disputed goes to the owner, with both sides in plain words. There is no round 3.
+
 ## Procedure: checkpoint
 
 Show, in this order:
 
-1. **The artifact**, or a link to it.
+1. **The artifact**, or a link to it, and the adversary's review result.
 2. **The evidence** behind each claim, at a glance (status with date and evidence strength).
 3. **What is unknown or inaccessible.**
 4. **Questions only the owner can answer.** Keep them few, plain, and with your recommendation.

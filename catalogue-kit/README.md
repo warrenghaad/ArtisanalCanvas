@@ -12,6 +12,7 @@ Nothing in this folder mentions a specific app, so it can be copied into any rep
 
 ## Read first
 
+0. `SAFETY.md`: no recursion, no building from descriptions, adversarial review. These rules override everything else.
 1. `CONSIDERATIONS.md`: how content is researched, ordered, summarized, illustrated, laid out, and reported to a non-developer owner.
 2. `OPERATING_MODEL.md`: stages, checkpoints, roles, evidence rules, records, repeat review.
 3. `template/TEMPLATE_SPEC.md`: what the tier 1 template must do.
@@ -23,7 +24,9 @@ schema/template.ts     tier 1 content format (Collection, Chapter, TemplateItem)
 schema/catalogue.ts    tier 2 records (entries, source ledger, decisions, config, manifest)
 schema/adapter.ts      tier 2 entries -> tier 1 items (status words and icons live here)
 scripts/inventory.ts   structural source map of any git ref; compare refs; files changed since
-scripts/validate.ts    checks records, evidence paths, template mapping; --recheck; --export
+scripts/validate.ts    checks records, evidence paths, template mapping, hazards; --recheck; --export
+scripts/scan-hazards.ts  searches files (or another branch with --ref) for recursion hazards
+safety/blocked-sources.json  sources nothing may read, write, or name as canon (owner-maintained)
 skills/                three draft skills: evidence audit, editorial, review coordination
 prompts/lead-agent.md  standing prompt for the catalogue lead agent (fill in the {{…}})
 templates/layout-spec.md  outline for the stage-4 written layout spec
@@ -55,6 +58,10 @@ npx tsx catalogue-kit/scripts/validate.ts catalogue
 
 ```bash
 npx tsx catalogue-kit/scripts/validate.ts catalogue --recheck
+```
+
+```bash
+npx tsx catalogue-kit/scripts/scan-hazards.ts --out catalogue/safety/hazard-scan-main.md
 ```
 
 ```bash
