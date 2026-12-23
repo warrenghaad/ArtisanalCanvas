@@ -1,10 +1,10 @@
 # Hazard scan
 
-Commit ce6c4f7. Scope: all tracked files.
+Commit ce59334. Scope: all tracked files.
 
 This is a pattern search. It lists candidates for review, including false alarms, and cannot prove anything is safe. See `catalogue-kit/SAFETY.md`.
 
-**64 finding(s) in 13 file(s), 0 blocking.** By kind: output-feeds-input 55, rag-execution 5, external-canon-source 1, unbounded-generation 3. On the allowlist: 17.
+**64 finding(s) in 13 file(s), 0 blocking.** By kind: output-feeds-input 55, rag-execution 5, external-canon-source 1, unbounded-generation 3. On the allowlist: 20.
 
 ## For review
 

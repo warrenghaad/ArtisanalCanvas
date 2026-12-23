@@ -71,6 +71,8 @@ export function entryToItem(e: CatalogueEntry): TemplateItem {
           origin: e.caption.imageOrigin ?? "Unknown origin",
           kind: e.caption.imageKind ?? "illustration",
           aspect: "free",
+          crops: {},
+          edits: [],
         }
       : undefined,
     caption: e.caption.text,
@@ -80,6 +82,7 @@ export function entryToItem(e: CatalogueEntry): TemplateItem {
       { label: CLAIM_LABELS[e.claimType], icon: "quote", tone: "neutral" },
     ] satisfies Badge[],
     sections,
+    blocks: [],
     facets: {
       status: [s.label],
       where: [APPLICABILITY_LABELS[e.applicability]],

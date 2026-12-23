@@ -2,7 +2,7 @@
 
 This document holds the thinking behind the catalogue: how its content is researched, ordered, summarized, illustrated, laid out, and reported to the owner. It applies to all three tiers:
 
-1. **Template**: the eTextbook-style reading template (combined Figma file + Storybook).
+1. **Template**: the adaptive eTextbook-style reading template that Replit builds in Storybook from the Figma eTextbook and the Card Stack.
 2. **Functionality catalogue**: the template specialized to catalogue what an app does.
 3. **App catalogue**: tier 2 applied to one app (first: ArtisanalCanvas).
 

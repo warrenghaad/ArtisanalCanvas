@@ -1,6 +1,6 @@
 # Replit task 2: catalogue screens on the template (tier 2)
 
-**Only after** task 1 is approved by the owner.
+**Only after** the template (template tasks 1–7 in `prompts/template/`) is approved by the owner.
 
 ---
 
@@ -24,7 +24,7 @@ Show functionality catalogue records with the tier 1 template, by converting the
 
 ## Not allowed
 
-Same as task 1. Also: no editing of statuses in the interface (agents write records; the owner approves).
+Same as the template tasks (see `prompts/template/replit-setup.md` §6). Also: no editing of statuses in the interface (agents write records; the owner approves).
 
 ## Done looks like
 

@@ -23,6 +23,12 @@ Nothing in this folder mentions a specific app, so it can be copied into any rep
 schema/template.ts     tier 1 content format (Collection, Chapter, TemplateItem)
 schema/catalogue.ts    tier 2 records (entries, source ledger, decisions, config, manifest)
 schema/adapter.ts      tier 2 entries -> tier 1 items (status words and icons live here)
+schema/layout-rules.ts layout (L01–L12, C01–C04) and interaction (I01–I12) libraries; auto layout rules
+template/              TEMPLATE_SPEC, BUILD_DIRECTIONS, FUNCTIONS, COMPONENTS, LAYOUTS, INTERACTIONS, IMPORT_MAP
+scripts/check-template.ts  collection | functions | layout-coverage | scope
+scripts/prepare-images.ts  card-shape crops from focal points (needs sharp)
+scripts/analyze-media.ts   vision AI suggestions: caption, alt, focal point, missing blocks (OpenAI)
+scripts/story-screenshots.ts  Storybook screenshots at 1440 and 390 wide, plus a contact sheet
 scripts/inventory.ts   structural source map of any git ref; compare refs; files changed since
 scripts/validate.ts    checks records, evidence paths, template mapping, hazards; --recheck; --export
 scripts/scan-hazards.ts  searches files (or another branch with --ref) for recursion hazards

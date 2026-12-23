@@ -2,7 +2,8 @@
 
 A reusable eTextbook-style reading template. It shows any **collection → chapters → items** as a contents page, chapter openers, reading pages, a one-at-a-time card stack, and a carousel. It knows nothing about functionality catalogues or any specific app.
 
-- **Design source:** one combined Figma file ("Catalogue Template"), built from the owner's Figma eTextbook file and the Card Stack design. Originals are left untouched.
+- **Design sources:** the owner's Figma eTextbook file and the Card Stack project. **Replit combines them** into the template, recording every piece in `IMPORT_MAP.md`. The originals are left untouched.
+- **Adaptive:** layouts and interactions are chosen automatically from named libraries (`LAYOUTS.md`, `INTERACTIONS.md`, `schema/layout-rules.ts`). Images are placed from focal points, and AI suggestions stay labelled until the owner accepts them. Functions are listed in `FUNCTIONS.md`, components in `COMPONENTS.md`, and the phases in `BUILD_DIRECTIONS.md`.
 - **Built form:** React components + Storybook stories, in this repo.
 - **Content format:** `catalogue-kit/schema/template.ts` (`Collection`, `Chapter`, `TemplateItem`).
 - **Builder:** Replit. **Reviewer:** Claude, against §8. **Approver:** the owner.
@@ -12,12 +13,12 @@ A reusable eTextbook-style reading template. It shows any **collection → chapt
 
 ## 1. Where it lives and its boundaries
 
+The full list of named components and folders is in `COMPONENTS.md`. In outline:
+
 ```
 client/src/catalogue-template/
-  components/      CollectionOverview, ChapterOpener, ItemReadingPage, ItemCard,
-                   StackReview, ItemCarousel, ReviewSummary, BadgeChip, MediaFrame,
-                   SearchAndFilters
-  stories/         one *.stories.tsx per component, with the states in §6
+  components/      pages, chapter views, blocks, layouts, auto layout, media, suggestions, common
+  stories/         one *.stories.tsx per component, with the states in §6, each naming its function ids
   sample/          sample-collection.json (neutral, labelled "Sample")
   index.ts         public exports
   README.md        how to use it in another repo
@@ -29,9 +30,9 @@ client/src/catalogue-template/
 
 ## 2. Importing the sources
 
-### 2.1 Combined Figma file (Claude prepares it)
+### 2.1 Figma eTextbook (Replit reads it in template task 2)
 
-Frames, desktop (1440 wide) and mobile (390 wide) for each:
+Replit maps every page and frame into `IMPORT_MAP.md`; it doesn't build a separate combined Figma file. The page types each come from:
 
 | Frame | From |
 |---|---|
@@ -44,7 +45,7 @@ Frames, desktop (1440 wide) and mobile (390 wide) for each:
 | Review summary | new (simple list) |
 | States: long title, no image, empty chapter, sample label | new variants |
 
-Every frame has a link that Storybook stories embed.
+Every story embeds the link of the Figma frame it follows. New states with no frame are labelled "new".
 
 ### 2.2 Card Stack project (Replit imports it)
 

@@ -1,4 +1,10 @@
-# Replit task 1: build the tier 1 template (components + Storybook)
+# Superseded: do not paste
+
+Replaced by the seven template tasks in `catalogue/prompts/template/` (start with `replit-setup.md`). Replit combines the Figma eTextbook and the Card Stack itself (owner decision `replit-combines-figma`). This file is kept for history only.
+
+---
+
+# (Old) Replit task 1: build the tier 1 template (components + Storybook)
 
 **Before pasting:** Claude has built the combined Figma template file and added its link below.
 

@@ -73,5 +73,15 @@
     "file": "catalogue/decisions.json",
     "rule": "ingest-generate",
     "reason": "States the safety rule that forbids this; it describes a prohibition, not a process."
+  },
+  {
+    "file": "catalogue-kit/scripts/check-template.ts",
+    "rule": "spawn-or-schedule",
+    "reason": "Runs read-only git commands (diff, status) once per call."
+  },
+  {
+    "file": "catalogue/prompts/template/replit-setup.md",
+    "rule": "canon-pipeline",
+    "reason": "Names CanonForge only to forbid using it."
   }
 ]

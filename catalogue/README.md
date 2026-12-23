@@ -15,7 +15,7 @@ To bring them together well, the owner first needs a clear, honest picture of **
 
 | Tier | What | Status |
 |---|---|---|
-| 1. Template | Reusable eTextbook reading template: one combined Figma file + Storybook components | Waiting for the Figma links and the Card Stack design |
+| 1. Template | Adaptive eTextbook template: Storybook components that Replit builds from the Figma eTextbook and the Card Stack | Build package ready (`catalogue-kit/template/`, `prompts/template/`); waiting for the Figma link |
 | 2. Functionality catalogue | Template + status, evidence, review history, and the rules (`catalogue-kit/`) | Draft written; revised after the pilot |
 | 3. ArtisanalCanvas catalogue | This folder: real entries for this app | Setup done (sources, decisions, conflicts, inventories); no entries yet |
 
@@ -24,8 +24,8 @@ Current stage: **0 Setup** (see `config.json`).
 ## Who does what
 
 - **Owner**: decides meaning, names, order, priorities; approves each checkpoint.
-- **Claude** (in GitHub): writes the considerations, specs, prompts, skills, and rules; builds the combined Figma file; keeps the cross-project tools; reviews Replit's work against written acceptance criteria and explains the results in plain language.
-- **Replit**: builds the template and catalogue screens, runs the app, researches functions, takes screenshots, writes entries, and wires the catalogue into the app once approved.
+- **Claude** (in GitHub): writes the considerations, specs, prompts, skills, and rules; keeps the cross-project tools; reviews Replit's work against written acceptance criteria and explains the results in plain language.
+- **Replit**: combines the Figma eTextbook and the Card Stack into the template; builds the template and catalogue screens, runs the app, researches functions, takes screenshots, writes entries, and wires the catalogue into the app once approved.
 
 ## What we know so far (from the inventories, not yet verified by use)
 
@@ -53,15 +53,14 @@ Older instructions that conflict with these are listed in `RECONCILIATION.md`.
 | Step | Who | Ends with |
 |---|---|---|
 | Owner sends the Figma eTextbook link and says where the Card Stack design is | Owner | — |
-| Build the combined Figma template file | Claude | Owner looks at the file |
-| `prompts/replit-task-1-template.md`: template components + Storybook | Replit | Screenshot review (Claude checks, owner approves) |
+| `prompts/template/replit-setup.md`, then template tasks 1–7 (`prompts/template/`): research, import, setup, core, auto layout, images, final check | Replit; Claude reviews each as the adversary | Owner approves each task |
 | `prompts/replit-task-2-catalogue-screens.md`: catalogue screens on the template | Replit | Screenshot review |
 | `prompts/replit-task-3-pilot.md`: three real entries | Replit | **Checkpoint A**: do they truthfully show what exists, what's intended, what's unknown? |
 | Remaining entries, then chapters and order | Replit, Claude reviews | **Checkpoint B** |
 | Written layout for wiring into the app | Claude | **Checkpoint C** |
 | Wire the catalogue into the app | Replit | Owner check |
 
-Replit's standing instructions: `prompts/replit-lead-agent.md`.
+Replit's standing instructions: `prompts/replit-lead-agent.md`. Safety rules that override everything: `catalogue-kit/SAFETY.md`.
 
 ## Files
 
