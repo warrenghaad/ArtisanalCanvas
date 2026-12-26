@@ -1,0 +1,21 @@
+classDiagram
+direction TB
+class Lesson
+class SourceArtifact
+class PrimitiveConcept
+class ConstructionRecipe
+class VisualAsset
+class ExerciseCondition
+class DrawingAttempt
+class AssessmentObservation
+Lesson --> SourceArtifact : uses
+Lesson --> ConstructionRecipe : stages
+SourceArtifact --> PrimitiveConcept : evidences
+ConstructionRecipe --> PrimitiveConcept : constructs
+VisualAsset --> ConstructionRecipe : renders
+Lesson ..> ExerciseCondition : varies condition
+ConstructionRecipe ..> DrawingAttempt : attempted as
+ExerciseCondition ..> DrawingAttempt : conditions
+DrawingAttempt ..> AssessmentObservation : assessed by
+note for ExerciseCondition "Proposed extension: orientation, direction, scale, frame"
+note for DrawingAttempt "Proposed extension; no learner data collected"

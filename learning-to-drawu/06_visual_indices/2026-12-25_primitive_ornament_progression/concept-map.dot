@@ -1,0 +1,25 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#f8f5ee", pad="0.5", nodesep="0.55", ranksep="0.8", fontname="DejaVu Sans", fontsize=22, label="Historical evidence and drawing practice\nTyped concept map · proposal · 25 December 2026", labelloc=t];
+node [shape=record, fontname="DejaVu Sans", fontsize=13, color="#42544e", penwidth=1.4, style="rounded,filled", fillcolor="#ffffff", margin="0.18,0.12"];
+edge [fontname="DejaVu Sans", fontsize=11, color="#356b56", fontcolor="#254c3e", arrowsize=0.7, penwidth=1.4];
+Lesson [label="Lesson|One angle, many directions\lStatus: proposed lesson\l"];
+Source [label="Source artifact|Date and carrier\lSource and uncertainty\l"];
+Recipe [label="Construction recipe|Chevron → row → closure\lInvariants and checks\l"];
+Concept [label="Primitive concept|Segment / chevron / lozenge\lWorking granularity\l"];
+Visual [label="Visual asset|Exact schematic\lInteractive and static views\l"];
+Condition [label="Exercise condition|Orientation / direction / scale\lActor, recipient and camera frames\l",fillcolor="#fff4d7",color="#8b6722"];
+Attempt [label="Drawing attempt|Recipe + conditions + timepoint\lTemplate; no learner data\l",fillcolor="#fff4d7",color="#8b6722"];
+Assessment [label="Assessment observation|Ratio / angle / closure\lProjection / revision\l",fillcolor="#fff4d7",color="#8b6722"];
+Lesson -> Source [label="uses"];
+Lesson -> Recipe [label="stages"];
+Source -> Concept [label="evidences"];
+Recipe -> Concept [label="constructs"];
+Visual -> Recipe [label="renders"];
+Lesson -> Condition [label="varies condition",style=dashed,color="#8b6722",fontcolor="#73551d"];
+Recipe -> Attempt [label="attempted as",style=dashed,color="#8b6722",fontcolor="#73551d"];
+Condition -> Attempt [label="conditions",style=dashed,color="#8b6722",fontcolor="#73551d"];
+Attempt -> Assessment [label="assessed by",style=dashed,color="#8b6722",fontcolor="#73551d"];
+{rank=same; Source; Recipe; Condition;}
+Legend [shape=plaintext, label="Solid links: existing schema roles\nDashed links and gold boxes: proposed extensions\nHistorical date is evidence metadata, not a prerequisite edge",fontsize=12,fontcolor="#42544e"];
+Assessment -> Legend [style=invis];
+}

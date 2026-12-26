@@ -1,0 +1,961 @@
+{
+  "packet_id": "7f1ff731-d337-43f6-bb84-7f361a3c34ae",
+  "schema_version": "proposal-1.0",
+  "created": "2026-12-25",
+  "title": "Historical primitives and ornament: teaching progression",
+  "status": "proposal",
+  "baseline_status": "not_adopted",
+  "writer_instance": "chatgpt-root-primitive-ornament-20261225",
+  "schema_reference": {
+    "path": "docs/sacred-geometry/primitive-engine-rosetta-stone.schema.json",
+    "version": "1.0.0",
+    "scope": "role crosswalk only; source schema unchanged"
+  },
+  "learning_cube": {
+    "progression": [
+      "Notice",
+      "Mark",
+      "Measure",
+      "Shape",
+      "Rotate",
+      "Compose"
+    ],
+    "skill_fields": [
+      "line_control",
+      "proportion",
+      "spacing",
+      "pattern",
+      "projection"
+    ],
+    "learning_approaches": [
+      "observation",
+      "demonstration",
+      "making",
+      "comparison",
+      "explanation"
+    ]
+  },
+  "axes": {
+    "historical_attestation": "source date range, selected order, uncertainty",
+    "compositional_complexity": [
+      "primitive families",
+      "relations",
+      "nesting",
+      "spatial demand"
+    ],
+    "execution_variation": [
+      "orientation",
+      "direction",
+      "scale",
+      "support",
+      "tool"
+    ],
+    "projection": "separate object_pose and camera_pose"
+  },
+  "entities": [
+    {
+      "id": "7f1ff731-d337-43f6-bb84-7f361a3c34ae",
+      "key": "study",
+      "role": "curriculum_study",
+      "label": "Historical ornament and drawing execution",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "source_scope": "current request and cited sources",
+      "evidence_lane": "design_hypothesis"
+    },
+    {
+      "id": "ef88d504-9cd4-4c3d-ac28-42356785616b",
+      "key": "lesson",
+      "role": "lesson",
+      "label": "One angle, many directions",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "best_home": "adult practice; optional grades3–5 adaptation",
+      "readiness_signals": [
+        "place two endpoints",
+        "compare two lengths"
+      ],
+      "artifact_lane": [
+        "susa"
+      ],
+      "math_lane": [
+        "angle",
+        "ratio",
+        "translation",
+        "reflection"
+      ],
+      "studio_cycle": [
+        "observe",
+        "warmup",
+        "execute",
+        "vary",
+        "combine",
+        "calibrate"
+      ],
+      "assessment": [
+        "matched baseline/exit",
+        "ratio",
+        "angle",
+        "closure",
+        "physical/projected distinction"
+      ]
+    },
+    {
+      "id": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "key": "recipe",
+      "role": "construction_recipe",
+      "label": "Chevron, translated row, reflected lozenges",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "ordered_operations": [
+        "place equal-arm right-angle chevron",
+        "translate by endpoint-to-endpoint vector",
+        "reflect across endpoint baseline",
+        "compare corresponding vertices"
+      ],
+      "prerequisites": [
+        "segment endpoints",
+        "shared vertex"
+      ],
+      "verification_tests": [
+        "angle90deg",
+        "equal arms",
+        "closure",
+        "fixed translation vector"
+      ],
+      "failure_signals": [
+        "unequal arms",
+        "vertex drift",
+        "open closure"
+      ],
+      "recovery_moves": [
+        "enlarge",
+        "plot anchors",
+        "check one relation"
+      ]
+    },
+    {
+      "id": "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+      "key": "segment",
+      "role": "primitive_concept",
+      "label": "Straight segment",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "line segment",
+      "definition": "Straight path between two endpoints.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "straightness",
+        "two endpoints"
+      ],
+      "identity_scope": "modern ideal teaching geometry"
+    },
+    {
+      "id": "1f355823-bb8e-48bd-a20c-4b37104c4703",
+      "key": "chevron",
+      "role": "primitive_concept",
+      "label": "Equal-arm chevron",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "equal-arm right-angle chevron",
+      "definition": "Two equal segments sharing one endpoint at an included angle of 90 degrees.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "arm ratio1:1",
+        "included angle90degrees",
+        "one shared vertex"
+      ],
+      "decomposes_into": [
+        "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+        "ea6fcc66-ca3a-4cc2-a148-38d792fd8001"
+      ],
+      "identity_scope": "modern exercise unit; no claim of ancient construction method"
+    },
+    {
+      "id": "18e70805-48f1-479e-a878-cc1381d7e5d9",
+      "key": "row",
+      "role": "primitive_concept",
+      "label": "Repeated chevron row",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "translated chevron row",
+      "definition": "Copies of one chevron translated by a fixed endpoint-to-endpoint vector.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "motif congruence",
+        "repeat vector"
+      ],
+      "decomposes_into": [
+        "1f355823-bb8e-48bd-a20c-4b37104c4703"
+      ],
+      "identity_scope": "modern construction"
+    },
+    {
+      "id": "6b4e1133-612a-4b6d-9f5e-8f7859cab36b",
+      "key": "lozenge",
+      "role": "primitive_concept",
+      "label": "Closed reflected unit",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "closed quadrilateral",
+      "definition": "A closed four-sided boundary. In this recipe, reflection of an equal-arm chevron creates a rhombus; the chosen 90-degree case creates a square in diamond orientation.",
+      "dimensionality": 2,
+      "ambient_dimension": 2,
+      "invariants": [
+        "closure",
+        "four sides"
+      ],
+      "decomposes_into": [
+        "1f355823-bb8e-48bd-a20c-4b37104c4703"
+      ],
+      "identity_scope": "modern ideal; artifact instances approximate and not equated",
+      "exercise_constraints": [
+        "equal sides",
+        "reflection pairing",
+        "90-degree case is a square"
+      ]
+    },
+    {
+      "id": "fcac70b5-9e1c-43a2-bd77-ed34fc70f575",
+      "key": "visual",
+      "role": "visual_asset",
+      "label": "Interactive progression and schematic matrix",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "slug": "2026-12-25-primitive-ornament-practice-matrix",
+      "mime_type": "image/svg+xml",
+      "sha256": "f9b67726a64182baa25534fccff50388d5a0388957fd0f99b7dbf8bf77fdf524",
+      "width": 1180,
+      "height": 1080,
+      "source_note": "Original exact instructional geometry; not a historical reconstruction."
+    },
+    {
+      "id": "6dab8348-4b4c-424b-aa51-4b005419859e",
+      "key": "condition",
+      "role": "exercise_condition",
+      "label": "Execution and view condition",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "schema_status": "proposed_extension",
+      "fields": [
+        "page_angle",
+        "motif_orientation",
+        "stroke_direction",
+        "scale",
+        "support",
+        "tool",
+        "object_pose",
+        "camera_pose",
+        "projection_model",
+        "actor_frame",
+        "recipient_frame"
+      ]
+    },
+    {
+      "id": "02501e4e-c9f6-4805-ab79-41330cb61157",
+      "key": "attempt",
+      "role": "drawing_attempt",
+      "label": "Recorded trial",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "schema_status": "proposed_extension",
+      "state": "template_no_learner_data",
+      "fields": [
+        "recipe_id",
+        "condition_id",
+        "timepoint",
+        "drawing_reference"
+      ]
+    },
+    {
+      "id": "39ecc9fc-61be-4caa-aa48-0e44fd7a988f",
+      "key": "assessment",
+      "role": "assessment_observation",
+      "label": "Observed relation and revision",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "schema_status": "proposed_extension",
+      "state": "template_no_learner_data",
+      "fields": [
+        "attempt_id",
+        "criterion",
+        "observed_value",
+        "target",
+        "revision",
+        "notes"
+      ]
+    },
+    {
+      "id": "56485cf8-3f87-4c81-b4de-279ed642efae",
+      "key": "trinil",
+      "role": "source_artifact",
+      "label": "Trinil engraved shell",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Trinil engraved shell",
+      "date_or_range": "associated sediment bounds about 540–430 ka",
+      "place_or_people": "Java; Homo erectus attribution",
+      "carrier": "freshwater shell",
+      "source_url": "https://repository.naturalis.nl/pub/801266/",
+      "rights_note": "linked only; verify imagery rights before reproduction",
+      "accession_or_publication": "DUB1006-fL",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Incised geometric lines and zigzag; function and meaning unknown.",
+      "dating_basis": "sediment dating; uncertainties ±100 ka / ±50 ka",
+      "selected_chronological_rank": 1,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "a8038d15-fcb0-40a0-909b-7f87166a3cd2",
+      "key": "blombos",
+      "role": "source_artifact",
+      "label": "Blombos ochre drawing",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Blombos ochre drawing",
+      "date_or_range": "approximately 73 ka",
+      "place_or_people": "Blombos Cave, South Africa",
+      "carrier": "silcrete flake and ochre",
+      "source_url": "https://www.nature.com/articles/s41586-018-0514-3",
+      "rights_note": "linked only; verify imagery rights before reproduction",
+      "accession_or_publication": "L13",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Crosshatched pigment marks.",
+      "dating_basis": "archaeological level age",
+      "selected_chronological_rank": 2,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "5c229fd7-27d8-411b-a8c0-57739b9957a1",
+      "key": "diepkloof",
+      "role": "source_artifact",
+      "label": "Howiesons Poort engraved eggshell",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Howiesons Poort engraved eggshell",
+      "date_or_range": "adopted approximately 65–60 ka; chronology debated",
+      "place_or_people": "Southern Africa; Diepkloof/Klipdrift/Apollo 11 dataset",
+      "carrier": "ostrich eggshell",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338509",
+      "rights_note": "linked only; verify imagery rights before reproduction",
+      "accession_or_publication": "PLOS ONE e0338509",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Hatched bands and intersecting line arrangements.",
+      "dating_basis": "adopted date range, not resolved first appearance",
+      "selected_chronological_rank": 3,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "d7504e8f-6ef6-4235-beed-3d9277178afb",
+      "key": "susa",
+      "role": "source_artifact",
+      "label": "Susa checkerboard beaker",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Susa checkerboard beaker",
+      "date_or_range": "early to mid-fourth millennium BCE",
+      "place_or_people": "Susa, Iran",
+      "carrier": "ceramic",
+      "source_url": "https://www.metmuseum.org/art/collection/search/323792",
+      "rights_note": "Met object image marked Public Domain",
+      "accession_or_publication": "48.98.9",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Compartmented checkerboard diamonds and geometric borders.",
+      "dating_basis": "museum catalogue attribution",
+      "selected_chronological_rank": 4,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "8e1dda6f-f8ff-48fc-8ee9-90fa88cd1ab3",
+      "key": "newgrange",
+      "role": "source_artifact",
+      "label": "Newgrange carved motifs",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Newgrange carved motifs",
+      "date_or_range": "approximately 3200 BCE",
+      "place_or_people": "County Meath, Ireland",
+      "carrier": "stone monument",
+      "source_url": "https://source.museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange",
+      "rights_note": "linked only; verify imagery rights before reproduction",
+      "accession_or_publication": "Newgrange monument",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Carved spiral motifs.",
+      "dating_basis": "calibrated radiocarbon chronology",
+      "selected_chronological_rank": 5,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "73e7e5c5-721e-4c58-a744-9807e7e93de1",
+      "key": "krater",
+      "role": "source_artifact",
+      "label": "Hirschfeld Workshop krater",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Hirschfeld Workshop krater",
+      "date_or_range": "approximately 750–735 BCE",
+      "place_or_people": "Attic Greek",
+      "carrier": "terracotta",
+      "source_url": "https://www.metmuseum.org/art/collection/search/248904",
+      "rights_note": "Met object image marked Public Domain",
+      "accession_or_publication": "14.130.14",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Meander and patterned bands coexist with figures.",
+      "dating_basis": "museum attribution",
+      "selected_chronological_rank": 6,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "31b9767c-766e-4fc9-a6c0-5a583b3a6b8c",
+      "key": "lindisfarne",
+      "role": "source_artifact",
+      "label": "Lindisfarne Gospels",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Lindisfarne Gospels",
+      "date_or_range": "c.700 CE; catalogue 695–705",
+      "place_or_people": "Lindisfarne; British Library collection",
+      "carrier": "manuscript",
+      "source_url": "https://searcharchives.bl.uk/catalog/040-001102725",
+      "rights_note": "linked only; verify imagery rights before reproduction",
+      "accession_or_publication": "Cotton MS Nero D IV; f.26v",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Interlaced decoration; inspect the identified folio.",
+      "dating_basis": "manuscript catalogue dating",
+      "selected_chronological_rank": 7,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "c51f3126-2b7b-41f4-9d35-196aa9ec6b81",
+      "key": "tile",
+      "role": "source_artifact",
+      "label": "Iranian star-shaped tile",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "title": "Iranian star-shaped tile",
+      "date_or_range": "thirteenth–fourteenth century CE",
+      "place_or_people": "Iran, probably Kashan",
+      "carrier": "stonepaste tile",
+      "source_url": "https://www.metmuseum.org/art/collection/search/450434",
+      "rights_note": "Met object image marked Public Domain",
+      "accession_or_publication": "41.165.18",
+      "geometry_basis": "primary-source description; Met images additionally inspected",
+      "geometry_description": "Eight-pointed tile from a star-and-cross panel.",
+      "dating_basis": "museum dating and qualified location",
+      "selected_chronological_rank": 8,
+      "first_invention_claim": false,
+      "transmission_to_next": "not_asserted",
+      "evidence_lane": "historical_fact"
+    },
+    {
+      "id": "3cabf5e7-6e1c-4ceb-8e32-bc799b3e382b",
+      "key": "spiral",
+      "role": "primitive_concept",
+      "label": "Spiral",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "Spiral",
+      "definition": "A trajectory turns about a center while its radial distance changes; historical instances need not follow an exact mathematical equation.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "specified connectivity and organization"
+      ],
+      "identity_scope": "selected formal interpretation; not an attributed ancient recipe"
+    },
+    {
+      "id": "efc89b42-a807-45cd-8354-c03730e17439",
+      "key": "meander",
+      "role": "primitive_concept",
+      "label": "Angular meander",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "Angular meander",
+      "definition": "A recurrent angular path with a defined turn sequence; the exercise additionally constrains width.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "specified connectivity and organization"
+      ],
+      "identity_scope": "selected formal interpretation; not an attributed ancient recipe"
+    },
+    {
+      "id": "c21b5e48-111e-4a25-b4ec-00c4e7c79aa2",
+      "key": "interlace",
+      "role": "primitive_concept",
+      "label": "Interlaced bands",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "Interlaced bands",
+      "definition": "Continuous band paths with specified crossing order, represented through occlusion.",
+      "dimensionality": 1,
+      "ambient_dimension": 2,
+      "invariants": [
+        "specified connectivity and organization"
+      ],
+      "identity_scope": "selected formal interpretation; not an attributed ancient recipe"
+    },
+    {
+      "id": "1d3e520c-a188-4f8c-bccb-01f02b4dcce5",
+      "key": "star",
+      "role": "primitive_concept",
+      "label": "Eight-pointed star module",
+      "status": "proposal_instance",
+      "baseline_status": "not_adopted",
+      "canonical_name": "Eight-pointed star module",
+      "definition": "A planar module with eight outward points; boundary, interior ornament and tiling arrangement are distinguished.",
+      "dimensionality": 2,
+      "ambient_dimension": 2,
+      "invariants": [
+        "specified connectivity and organization"
+      ],
+      "identity_scope": "selected formal interpretation; not an attributed ancient recipe"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "06c84ede-2e84-4340-85c9-68e40f004d8e",
+      "subject": "ef88d504-9cd4-4c3d-ac28-42356785616b",
+      "predicate": "stages",
+      "object": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "a4f02da9-9a26-4606-b762-21dbf67b9160",
+      "subject": "ef88d504-9cd4-4c3d-ac28-42356785616b",
+      "predicate": "uses",
+      "object": "d7504e8f-6ef6-4235-beed-3d9277178afb",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "0caf13ef-c133-49ca-b37e-21178146e9a3",
+      "subject": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "predicate": "constructs",
+      "object": "1f355823-bb8e-48bd-a20c-4b37104c4703",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "61057cd2-8c00-4f97-9226-a9ef585431b3",
+      "subject": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "predicate": "constructs",
+      "object": "18e70805-48f1-479e-a878-cc1381d7e5d9",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "e72d11ed-bd22-4c0a-bd7a-9330479ad89d",
+      "subject": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "predicate": "constructs",
+      "object": "6b4e1133-612a-4b6d-9f5e-8f7859cab36b",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "f142410f-9579-4348-aeb4-149f546647e1",
+      "subject": "fcac70b5-9e1c-43a2-bd77-ed34fc70f575",
+      "predicate": "renders",
+      "object": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "999558dc-3b3c-4558-9ff5-e79f5483880a",
+      "subject": "56485cf8-3f87-4c81-b4de-279ed642efae",
+      "predicate": "evidences",
+      "object": "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Evidence for an instance of selected geometry, not identity with the modern recipe or proof of origin."
+    },
+    {
+      "id": "54ec47bd-9559-468c-bd6b-05f27190aaf4",
+      "subject": "a8038d15-fcb0-40a0-909b-7f87166a3cd2",
+      "predicate": "evidences",
+      "object": "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Evidence for an instance of selected geometry, not identity with the modern recipe or proof of origin."
+    },
+    {
+      "id": "b2f3d283-15b2-4bb9-81e6-c2fdb05f5d70",
+      "subject": "5c229fd7-27d8-411b-a8c0-57739b9957a1",
+      "predicate": "evidences",
+      "object": "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Evidence for an instance of selected geometry, not identity with the modern recipe or proof of origin."
+    },
+    {
+      "id": "63ab8de8-d627-42ca-9832-aef80e5e0d2b",
+      "subject": "d7504e8f-6ef6-4235-beed-3d9277178afb",
+      "predicate": "evidences",
+      "object": "6b4e1133-612a-4b6d-9f5e-8f7859cab36b",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Evidence for an instance of selected geometry, not identity with the modern recipe or proof of origin."
+    },
+    {
+      "id": "13e2ebe8-6853-448b-9478-9131ec97f8fd",
+      "subject": "73e7e5c5-721e-4c58-a744-9807e7e93de1",
+      "predicate": "evidences",
+      "object": "efc89b42-a807-45cd-8354-c03730e17439",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Evidence for an instance of selected geometry, not identity with the modern recipe or proof of origin."
+    },
+    {
+      "id": "6760b717-9e05-4167-871b-5e4c5dceb2bf",
+      "subject": "7f1ff731-d337-43f6-bb84-7f361a3c34ae",
+      "predicate": "contains",
+      "object": "ef88d504-9cd4-4c3d-ac28-42356785616b",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "75fabb0a-570b-4aac-8183-156d7102dac3",
+      "subject": "ef88d504-9cd4-4c3d-ac28-42356785616b",
+      "predicate": "varies_condition",
+      "object": "6dab8348-4b4c-424b-aa51-4b005419859e",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "5e7d66e2-4c2c-45da-8275-93a9f79e874f",
+      "subject": "2eea1dc8-98b5-4eac-9a79-bee2f81f0710",
+      "predicate": "attempted_as",
+      "object": "02501e4e-c9f6-4805-ab79-41330cb61157",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "39190892-017a-4fa5-8337-21d8d042e4e9",
+      "subject": "6dab8348-4b4c-424b-aa51-4b005419859e",
+      "predicate": "conditions",
+      "object": "02501e4e-c9f6-4805-ab79-41330cb61157",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "6c9bf00b-d461-4356-b6ed-854d67328841",
+      "subject": "02501e4e-c9f6-4805-ab79-41330cb61157",
+      "predicate": "assessed_by",
+      "object": "39ecc9fc-61be-4caa-aa48-0e44fd7a988f",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "049fc241-8ba3-48ab-9c57-5f6ebbd66183",
+      "subject": "ea6fcc66-ca3a-4cc2-a148-38d792fd8001",
+      "predicate": "component_of",
+      "object": "1f355823-bb8e-48bd-a20c-4b37104c4703",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "33eed5ab-7aa0-46f5-9c94-2113247464ac",
+      "subject": "1f355823-bb8e-48bd-a20c-4b37104c4703",
+      "predicate": "repeated_in",
+      "object": "18e70805-48f1-479e-a878-cc1381d7e5d9",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "c406f99a-c279-4de7-a453-26a831929876",
+      "subject": "1f355823-bb8e-48bd-a20c-4b37104c4703",
+      "predicate": "reflected_to_close",
+      "object": "6b4e1133-612a-4b6d-9f5e-8f7859cab36b",
+      "schema_status": "proposed_extension",
+      "assertion_status": "proposal_mapping",
+      "rationale": ""
+    },
+    {
+      "id": "76538b31-cffb-4d43-a8df-16e2798fe737",
+      "subject": "8e1dda6f-f8ff-48fc-8ee9-90fa88cd1ab3",
+      "predicate": "evidences",
+      "object": "3cabf5e7-6e1c-4ceb-8e32-bc799b3e382b",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Selected formal relationship observed or source-described; no origin or transmission asserted."
+    },
+    {
+      "id": "a1de056c-2a8e-467b-81cc-7c87c5153ce7",
+      "subject": "31b9767c-766e-4fc9-a6c0-5a583b3a6b8c",
+      "predicate": "evidences",
+      "object": "c21b5e48-111e-4a25-b4ec-00c4e7c79aa2",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Selected formal relationship observed or source-described; no origin or transmission asserted."
+    },
+    {
+      "id": "3d1fe3cd-27ef-4439-8e0c-2174405d4397",
+      "subject": "c51f3126-2b7b-41f4-9d35-196aa9ec6b81",
+      "predicate": "evidences",
+      "object": "1d3e520c-a188-4f8c-bccb-01f02b4dcce5",
+      "schema_status": "existing_schema_role",
+      "assertion_status": "proposal_mapping",
+      "rationale": "Selected formal relationship observed or source-described; no origin or transmission asserted."
+    }
+  ],
+  "particles": [
+    {
+      "particle_id": "49ef664c-672b-4a5b-a99e-4f882b77aff1",
+      "status": "proposal",
+      "statement": "A primitive is relative to a declared working granularity.",
+      "occurrences": [
+        {
+          "occurrence_id": "394939f3-3c76-44a9-a7d2-9a6179a6af10",
+          "source_path": "learning-to-drawu/05_drills/2026-12-25_primitive_ornament_progression.md",
+          "selector": {
+            "type": "comment_anchor",
+            "value": "primitive-granularity"
+          }
+        }
+      ]
+    },
+    {
+      "particle_id": "6ff9b8d7-47ff-419b-a6f1-a31b9b4152fe",
+      "status": "proposal",
+      "statement": "Actor and recipient frames remain distinct from camera projection; physical invariants need not retain their screen metrics.",
+      "occurrences": [
+        {
+          "occurrence_id": "4e583794-4a2f-4be7-af7e-985725929f7a",
+          "source_path": "learning-to-drawu/05_drills/2026-12-25_primitive_ornament_progression.md",
+          "selector": {
+            "type": "comment_anchor",
+            "value": "execution-and-projection"
+          }
+        }
+      ]
+    },
+    {
+      "particle_id": "24134421-00dd-48f5-8e73-5e5f6e4f8340",
+      "status": "proposal",
+      "statement": "Lateral execution variation and added relational complexity are independent teaching routes.",
+      "occurrences": [
+        {
+          "occurrence_id": "f2f65a3d-f0c8-457c-a014-71af9cfff78b",
+          "source_path": "learning-to-drawu/05_drills/2026-12-25_primitive_ornament_progression.md",
+          "selector": {
+            "type": "comment_anchor",
+            "value": "two-progression-routes"
+          }
+        }
+      ]
+    },
+    {
+      "particle_id": "870c36ad-7b15-48fb-a3b1-f960fe48c8d5",
+      "status": "proposal",
+      "statement": "Historical attestation, modern exercise design and concept identity have separate provenance.",
+      "occurrences": [
+        {
+          "occurrence_id": "9d48ea3f-0b39-45d0-9ca0-b271aca67f9d",
+          "source_path": "learning-to-drawu/05_drills/2026-12-25_primitive_ornament_progression.md",
+          "selector": {
+            "type": "comment_anchor",
+            "value": "evidence-and-lesson-identity"
+          }
+        }
+      ]
+    }
+  ],
+  "atom_bundles": [
+    {
+      "atomic_id": "89b74c5a-62fc-415f-9ec8-47c3410cea04",
+      "label": "Drawing through historically attested ornament",
+      "status": "proposal",
+      "members": [
+        "49ef664c-672b-4a5b-a99e-4f882b77aff1",
+        "6ff9b8d7-47ff-419b-a6f1-a31b9b4152fe",
+        "24134421-00dd-48f5-8e73-5e5f6e4f8340",
+        "870c36ad-7b15-48fb-a3b1-f960fe48c8d5"
+      ]
+    }
+  ],
+  "evidence_rules": [
+    "date is not invention",
+    "similarity is not transmission",
+    "modern ideal geometry is not an exact historical object",
+    "diagram layout is not ontology",
+    "matched baseline and exit conditions"
+  ],
+  "files": {
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/concept-map.dot": {
+      "bytes": 2179,
+      "sha256": "6c32fd163445b5b4b3c37ce61fff16376d14917284888482f0cd43d01e6b8253"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/concept-map.png": {
+      "bytes": 235889,
+      "sha256": "1e4a3d97eaa460d526c0c8416d91c6d2efcc959bb6f3ee47b898ab404aa87f54"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/index.html": {
+      "bytes": 21168,
+      "sha256": "efc3c179d120fb21d5e2eb82d1fb4329fbeb4eea059143a85b09df6a77725c8a"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/concept-map.mmd": {
+      "bytes": 781,
+      "sha256": "4f3eaffb1a30d26bea3d79bd8399ccf6bf46b012af04993087938a4d589adfa3"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/practice-matrix.png": {
+      "bytes": 148055,
+      "sha256": "395ea8f5f027c00b621a6a00a6eef3ccc779f8b1e0c0f823a606c0c40a450e18"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/concept-map.svg": {
+      "bytes": 13481,
+      "sha256": "8ab93d54626c40357cd7bac25fff6f078e591f3dda468a1db562f46e28245364"
+    },
+    "learning-to-drawu/06_visual_indices/2026-12-25_primitive_ornament_progression/practice-matrix.svg": {
+      "bytes": 12787,
+      "sha256": "f9b67726a64182baa25534fccff50388d5a0388957fd0f99b7dbf8bf77fdf524"
+    }
+  },
+  "term_inventory": [
+    {
+      "id": "44765947-b79e-431d-91bf-5d4f85ee3520",
+      "term": "geometric engraving",
+      "field": "archaeology",
+      "status": "working_definition",
+      "concept_ids": [
+        "ea6fcc66-ca3a-4cc2-a148-38d792fd8001"
+      ],
+      "instantiation_ids": [
+        "56485cf8-3f87-4c81-b4de-279ed642efae"
+      ],
+      "relation_kind": "instantiates_selected_geometry"
+    },
+    {
+      "id": "a67248ef-bc31-4025-9660-e8a88c175a41",
+      "term": "crosshatching",
+      "field": "art and archaeology",
+      "status": "working_definition",
+      "concept_ids": [
+        "ea6fcc66-ca3a-4cc2-a148-38d792fd8001"
+      ],
+      "instantiation_ids": [
+        "a8038d15-fcb0-40a0-909b-7f87166a3cd2"
+      ],
+      "relation_kind": "combines_strokes"
+    },
+    {
+      "id": "8e433528-b185-49dd-bab9-4d9057a25799",
+      "term": "hatched band",
+      "field": "archaeology",
+      "status": "working_definition",
+      "concept_ids": [
+        "ea6fcc66-ca3a-4cc2-a148-38d792fd8001"
+      ],
+      "instantiation_ids": [
+        "5c229fd7-27d8-411b-a8c0-57739b9957a1"
+      ],
+      "relation_kind": "combines_strokes"
+    },
+    {
+      "id": "98ad0bf6-65ab-40a7-b8ec-17ac23f1ec07",
+      "term": "chevron",
+      "field": "modern drawing exercise",
+      "status": "working_definition",
+      "concept_ids": [
+        "1f355823-bb8e-48bd-a20c-4b37104c4703"
+      ],
+      "instantiation_ids": [],
+      "relation_kind": "names_exercise_unit"
+    },
+    {
+      "id": "67bef641-82ac-4b81-8a54-9f0b069502a6",
+      "term": "lozenge",
+      "field": "art and geometry",
+      "status": "working_definition",
+      "concept_ids": [
+        "6b4e1133-612a-4b6d-9f5e-8f7859cab36b"
+      ],
+      "instantiation_ids": [
+        "d7504e8f-6ef6-4235-beed-3d9277178afb"
+      ],
+      "relation_kind": "approximate_visual_instance"
+    },
+    {
+      "id": "d07c7ddf-a2d0-4994-a5bd-ad29fc4175c6",
+      "term": "spiral",
+      "field": "geometry and ornament",
+      "status": "working_definition",
+      "concept_ids": [
+        "3cabf5e7-6e1c-4ceb-8e32-bc799b3e382b"
+      ],
+      "instantiation_ids": [
+        "8e1dda6f-f8ff-48fc-8ee9-90fa88cd1ab3"
+      ],
+      "relation_kind": "approximate_visual_instance"
+    },
+    {
+      "id": "bcb785e1-7cf1-4eea-ad8a-bca22120080d",
+      "term": "meander",
+      "field": "ornament",
+      "status": "working_definition",
+      "concept_ids": [
+        "efc89b42-a807-45cd-8354-c03730e17439"
+      ],
+      "instantiation_ids": [
+        "73e7e5c5-721e-4c58-a744-9807e7e93de1"
+      ],
+      "relation_kind": "names_motif_family"
+    },
+    {
+      "id": "735c5406-e067-4ca7-818e-79b9da00a386",
+      "term": "interlace",
+      "field": "art",
+      "status": "working_definition",
+      "concept_ids": [
+        "c21b5e48-111e-4a25-b4ec-00c4e7c79aa2"
+      ],
+      "instantiation_ids": [
+        "31b9767c-766e-4fc9-a6c0-5a583b3a6b8c"
+      ],
+      "relation_kind": "names_relation_family"
+    },
+    {
+      "id": "b2331a42-54bf-4b40-ba94-9b35e5a3bd6e",
+      "term": "star-and-cross panel",
+      "field": "architectural ornament",
+      "status": "working_definition",
+      "concept_ids": [
+        "1d3e520c-a188-4f8c-bccb-01f02b4dcce5"
+      ],
+      "instantiation_ids": [
+        "c51f3126-2b7b-41f4-9d35-196aa9ec6b81"
+      ],
+      "relation_kind": "combines_modules"
+    }
+  ]
+}
